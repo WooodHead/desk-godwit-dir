@@ -1,0 +1,770 @@
+[
+  {
+    "slug": "zendesk",
+    "name": "Zendesk",
+    "websiteUrl": "https://www.zendesk.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "freshdesk",
+    "name": "Freshdesk",
+    "websiteUrl": "https://www.freshworks.com/freshdesk/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "intercom",
+    "name": "Intercom",
+    "websiteUrl": "https://www.intercom.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "helpscout",
+    "name": "Help Scout",
+    "websiteUrl": "https://www.helpscout.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "front",
+    "name": "Front",
+    "websiteUrl": "https://front.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "zoho-desk",
+    "name": "Zoho Desk",
+    "websiteUrl": "https://www.zoho.com/desk/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "hubspot-service-hub",
+    "name": "HubSpot Service Hub",
+    "websiteUrl": "https://www.hubspot.com/products/service",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "salesforce-service-cloud",
+    "name": "Salesforce Service Cloud",
+    "websiteUrl": "https://www.salesforce.com/service/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "kayako",
+    "name": "Kayako",
+    "websiteUrl": "https://kayako.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "happyfox",
+    "name": "HappyFox",
+    "websiteUrl": "https://www.happyfox.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "liveagent",
+    "name": "LiveAgent",
+    "websiteUrl": "https://www.liveagent.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "gorgias",
+    "name": "Gorgias",
+    "websiteUrl": "https://www.gorgias.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "richpanel",
+    "name": "Richpanel",
+    "websiteUrl": "https://www.richpanel.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "reamaze",
+    "name": "Re:amaze",
+    "websiteUrl": "https://www.reamaze.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "kustomer",
+    "name": "Kustomer",
+    "websiteUrl": "https://www.kustomer.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "gladly",
+    "name": "Gladly",
+    "websiteUrl": "https://www.gladly.ai/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "dixa",
+    "name": "Dixa",
+    "websiteUrl": "https://www.dixa.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "genesys-cloud",
+    "name": "Genesys Cloud CX",
+    "websiteUrl": "https://www.genesys.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "nice-cxone",
+    "name": "NICE CXone",
+    "websiteUrl": "https://www.nice.com/products/cxone",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "jira-service-management",
+    "name": "Jira Service Management",
+    "websiteUrl": "https://www.atlassian.com/software/jira/service-management",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "freshservice",
+    "name": "Freshservice",
+    "websiteUrl": "https://www.freshworks.com/freshservice/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "solarwinds-service-desk",
+    "name": "SolarWinds Service Desk",
+    "websiteUrl": "https://www.solarwinds.com/service-desk",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "manageengine-servicedesk",
+    "name": "ManageEngine ServiceDesk Plus",
+    "websiteUrl": "https://www.manageengine.com/products/service-desk/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "haloitsm",
+    "name": "HaloITSM",
+    "websiteUrl": "https://haloitsm.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "invgate-service-desk",
+    "name": "InvGate Service Desk",
+    "websiteUrl": "https://invgate.com/service-desk",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "topdesk",
+    "name": "TOPdesk",
+    "websiteUrl": "https://www.topdesk.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "sysaid",
+    "name": "SysAid",
+    "websiteUrl": "https://www.sysaid.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "ninjaone-ticketing",
+    "name": "NinjaOne Ticketing",
+    "websiteUrl": "https://www.ninjaone.com/ticketing/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "syncro",
+    "name": "Syncro",
+    "websiteUrl": "https://syncromsp.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "superops",
+    "name": "SuperOps",
+    "websiteUrl": "https://superops.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "autotask",
+    "name": "Datto Autotask",
+    "websiteUrl": "https://www.datto.com/products/autotask-psa/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "connectwise-psa",
+    "name": "ConnectWise PSA",
+    "websiteUrl": "https://www.connectwise.com/platform/business-management/psa",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "mojo-helpdesk",
+    "name": "Mojo Helpdesk",
+    "websiteUrl": "https://www.mojohelpdesk.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "jitbit",
+    "name": "Jitbit Helpdesk",
+    "websiteUrl": "https://www.jitbit.com/helpdesk/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "deskpro",
+    "name": "Deskpro",
+    "websiteUrl": "https://www.deskpro.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "vision-helpdesk",
+    "name": "Vision Helpdesk",
+    "websiteUrl": "https://www.visionhelpdesk.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "proprofs-helpdesk",
+    "name": "ProProfs Help Desk",
+    "websiteUrl": "https://www.proprofsdesk.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "teamwork-desk",
+    "name": "Teamwork Desk",
+    "websiteUrl": "https://www.teamwork.com/desk/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "supportbee",
+    "name": "SupportBee",
+    "websiteUrl": "https://supportbee.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "dragapp",
+    "name": "Drag",
+    "websiteUrl": "https://www.dragapp.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "missive",
+    "name": "Missive",
+    "websiteUrl": "https://missiveapp.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "keepsimple-inbox",
+    "name": "Spark Mail Teams",
+    "websiteUrl": "https://sparkmailapp.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "groovehq",
+    "name": "Groove",
+    "websiteUrl": "https://www.groovehq.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "helpjuice",
+    "name": "Helpjuice",
+    "websiteUrl": "https://helpjuice.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "document360",
+    "name": "Document360",
+    "websiteUrl": "https://document360.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "knowledgeowl",
+    "name": "KnowledgeOwl",
+    "websiteUrl": "https://www.knowledgeowl.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "helpspace",
+    "name": "HelpSpace",
+    "websiteUrl": "https://helpspace.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "enchant",
+    "name": "Enchant",
+    "websiteUrl": "https://www.enchant.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "helpmonks",
+    "name": "Helpmonks",
+    "websiteUrl": "https://helpmonks.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "plain",
+    "name": "Plain",
+    "websiteUrl": "https://www.plain.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "thena",
+    "name": "Thena",
+    "websiteUrl": "https://www.thena.ai/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "unthread",
+    "name": "Unthread",
+    "websiteUrl": "https://unthread.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "foqal",
+    "name": "Foqal",
+    "websiteUrl": "https://www.foqal.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "atlas-support",
+    "name": "Atlas Support",
+    "websiteUrl": "https://atlas.so/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "trengo",
+    "name": "Trengo",
+    "websiteUrl": "https://trengo.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "respond-io",
+    "name": "respond.io",
+    "websiteUrl": "https://respond.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "wati",
+    "name": "WATI",
+    "websiteUrl": "https://www.wati.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "landbot",
+    "name": "Landbot",
+    "websiteUrl": "https://landbot.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "chatbase",
+    "name": "Chatbase",
+    "websiteUrl": "https://www.chatbase.co/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "decagon",
+    "name": "Decagon",
+    "websiteUrl": "https://decagon.ai/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "sierra-ai",
+    "name": "Sierra",
+    "websiteUrl": "https://sierra.ai/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "ultimate-ai",
+    "name": "Ultimate",
+    "websiteUrl": "https://www.ultimate.ai/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "aisera",
+    "name": "Aisera",
+    "websiteUrl": "https://aisera.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "kore-ai",
+    "name": "Kore.ai",
+    "websiteUrl": "https://kore.ai/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "myaskai",
+    "name": "My AskAI",
+    "websiteUrl": "https://myaskai.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "docsbot",
+    "name": "DocsBot AI",
+    "websiteUrl": "https://docsbot.ai/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "crisp",
+    "name": "Crisp",
+    "websiteUrl": "https://crisp.chat/en/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "tidio",
+    "name": "Tidio",
+    "websiteUrl": "https://www.tidio.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "livechat",
+    "name": "LiveChat",
+    "websiteUrl": "https://www.livechat.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "tawk-to",
+    "name": "tawk.to",
+    "websiteUrl": "https://www.tawk.to/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "drift",
+    "name": "Drift",
+    "websiteUrl": "https://www.salesloft.com/platform/drift",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "olark",
+    "name": "Olark",
+    "websiteUrl": "https://www.olark.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "smartsupp",
+    "name": "Smartsupp",
+    "websiteUrl": "https://www.smartsupp.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "chaport",
+    "name": "Chaport",
+    "websiteUrl": "https://www.chaport.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "jivochat",
+    "name": "JivoChat",
+    "websiteUrl": "https://www.jivochat.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "comm100",
+    "name": "Comm100",
+    "websiteUrl": "https://www.comm100.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "userlike",
+    "name": "Userlike",
+    "websiteUrl": "https://www.userlike.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "liveperson",
+    "name": "LivePerson",
+    "websiteUrl": "https://www.liveperson.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "talkdesk",
+    "name": "Talkdesk",
+    "websiteUrl": "https://www.talkdesk.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "aircall",
+    "name": "Aircall",
+    "websiteUrl": "https://aircall.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "cloudtalk",
+    "name": "CloudTalk",
+    "websiteUrl": "https://www.cloudtalk.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "khoros",
+    "name": "Khoros Service",
+    "websiteUrl": "https://khoros.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "emplifi",
+    "name": "Emplifi Service",
+    "websiteUrl": "https://emplifi.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "helpshift",
+    "name": "Helpshift",
+    "websiteUrl": "https://www.helpshift.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "use-response",
+    "name": "UseResponse",
+    "websiteUrl": "https://www.useresponse.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "elevio",
+    "name": "Elevio",
+    "websiteUrl": "https://elev.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "stonly",
+    "name": "Stonly",
+    "websiteUrl": "https://stonly.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "helpscout-beacon",
+    "name": "Featurebase",
+    "websiteUrl": "https://www.featurebase.app/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "canny",
+    "name": "Canny",
+    "websiteUrl": "https://canny.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "sleekplan",
+    "name": "Sleekplan",
+    "websiteUrl": "https://sleekplan.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "gladly-hero",
+    "name": "Edesk",
+    "websiteUrl": "https://www.edesk.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "channelreply",
+    "name": "ChannelReply",
+    "websiteUrl": "https://www.channelreply.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "replyco",
+    "name": "Replyco",
+    "websiteUrl": "https://www.replyco.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "tido-ecom",
+    "name": "HelpFlow",
+    "websiteUrl": "https://helpflow.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "freshchat",
+    "name": "Freshchat",
+    "websiteUrl": "https://www.freshworks.com/live-chat-software/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "zoho-salesiq",
+    "name": "Zoho SalesIQ",
+    "websiteUrl": "https://www.zoho.com/salesiq/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "bitrix24-helpdesk",
+    "name": "Bitrix24 Contact Center",
+    "websiteUrl": "https://www.bitrix24.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "monday-service",
+    "name": "monday service",
+    "websiteUrl": "https://monday.com/service",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "clickup-support",
+    "name": "ClickUp Customer Service",
+    "websiteUrl": "https://clickup.com/teams/customer-service",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "team-support",
+    "name": "TeamSupport",
+    "websiteUrl": "https://www.teamsupport.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "supportpal",
+    "name": "SupportPal",
+    "websiteUrl": "https://www.supportpal.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "kayako-classic",
+    "name": "Cayzu",
+    "websiteUrl": "https://www.cayzu.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "spiceworks",
+    "name": "Spiceworks Cloud Help Desk",
+    "websiteUrl": "https://www.spiceworks.com/free-cloud-help-desk-software/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "easy-vista",
+    "name": "EasyVista",
+    "websiteUrl": "https://www.easyvista.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "cherwell",
+    "name": "Ivanti Neurons ITSM",
+    "websiteUrl": "https://www.ivanti.com/products/ivanti-neurons-for-itsm",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "matrix42",
+    "name": "Matrix42",
+    "websiteUrl": "https://www.matrix42.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "bolddesk",
+    "name": "BoldDesk",
+    "websiteUrl": "https://www.bolddesk.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "helprace",
+    "name": "Helprace",
+    "websiteUrl": "https://helprace.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "udesk",
+    "name": "Sobot",
+    "websiteUrl": "https://www.sobot.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "helpspot",
+    "name": "HelpSpot",
+    "websiteUrl": "https://www.helpspot.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "twilio-flex",
+    "name": "Twilio Flex",
+    "websiteUrl": "https://www.twilio.com/en-us/flex",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "amazon-connect",
+    "name": "Amazon Connect",
+    "websiteUrl": "https://aws.amazon.com/connect/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "chatwoot",
+    "name": "Chatwoot",
+    "websiteUrl": "https://www.chatwoot.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "zammad",
+    "name": "Zammad",
+    "websiteUrl": "https://zammad.org/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "freescout",
+    "name": "FreeScout",
+    "websiteUrl": "https://freescout.net/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "osticket",
+    "name": "osTicket",
+    "websiteUrl": "https://osticket.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "hesk",
+    "name": "HESK",
+    "websiteUrl": "https://www.hesk.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "uvdesk",
+    "name": "UVdesk",
+    "websiteUrl": "https://www.uvdesk.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "glpi",
+    "name": "GLPI",
+    "websiteUrl": "https://glpi-project.org/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "otobo",
+    "name": "OTOBO",
+    "websiteUrl": "https://otobo.de/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "znuny",
+    "name": "Znuny",
+    "websiteUrl": "https://www.znuny.org/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "itop",
+    "name": "iTop",
+    "websiteUrl": "https://www.combodo.com/itop-193",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "frappe-helpdesk",
+    "name": "Frappe Helpdesk",
+    "websiteUrl": "https://frappe.io/helpdesk",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "erxes",
+    "name": "erxes",
+    "websiteUrl": "https://erxes.io/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "rocketchat-omnichannel",
+    "name": "Rocket.Chat",
+    "websiteUrl": "https://www.rocket.chat/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "mattermost-playbooks",
+    "name": "Mattermost",
+    "websiteUrl": "https://mattermost.com/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "mantisbt",
+    "name": "MantisBT",
+    "websiteUrl": "https://www.mantisbt.org/",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "redmine",
+    "name": "Redmine",
+    "websiteUrl": "https://www.redmine.org/",
+    "checkedAt": "2026-12-20"
+  }
+]

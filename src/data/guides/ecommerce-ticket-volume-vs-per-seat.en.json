@@ -1,0 +1,209 @@
+{
+  "slug": "ecommerce-ticket-volume-vs-per-seat",
+  "title": "E-commerce Helpdesk Pricing: Ticket-Volume Tiers vs. Per-Seat Licenses and AI Add-Ons",
+  "summary": "A practical 2026 procurement comparison of ticket-volume billing (Gorgias), per-seat annual plans, flat workspace tiers (Crisp), open-source options, and usage-based AI fees, complete with break-even seat formulas and a seasonal DTC budget case study.",
+  "updatedAt": "2026-12-20",
+  "readMinutes": 11,
+  "intro": [
+    "Choosing a customer support platform for an online store used to come down to a single question: how many agents need a login? That shortcut no longer works. Today, e-commerce teams have to weigh four competing pricing structures side by side: monthly ticket-volume tiers with unlimited agents, per-seat annual licenses, flat workspace tiers with fixed seat caps, and $0-license self-hosted open-source tools. Add per-resolution AI fees on top, and two vendors with nearly identical headline prices can produce wildly different annual invoices.",
+    "This guide compares published official rates verified as of 2026-12-20 across 21 commercial and open-source helpdesk products. Rather than ranking tools by marketing slogans, we calculate exact break-even seat counts, effective cost per ticket, AI automation sensitivity, and peak-season swings so finance and support leads can budget before requesting formal vendor quotes.",
+    "USD estimate disclaimer: All dollar figures below are software license subtotals derived strictly from published official rates checked on 2026-12-20. They exclude taxes, SMS and MMS messaging charges, voice or telephony minutes, WhatsApp or carrier pass-through fees, paid add-ons not explicitly itemized, custom migration services, and self-hosted server infrastructure. Figures are intended solely for internal budgeting and shortlist preparation; written vendor quotes and signed order forms always govern final contract pricing."
+  ],
+  "sections": [
+    {
+      "heading": "1. The Four Helpdesk Pricing Models Online Stores Actually Face",
+      "paragraphs": [
+        "Every e-commerce support stack falls into one of four billing mechanisms. Understanding which unit scales your bill—inquiries, human logins, workspace tier bands, or internal infrastructure—prevents budget surprises during product launches, holiday rushes, and cross-functional rollouts.",
+        "Ticket-volume pricing removes the friction of inviting non-support staff. With Gorgias, published monthly plans include unlimited agents and bill by ticket quota: Starter at $40/month for 50 tickets, Basic at $90/month for 300 tickets, Pro at $550/month for 2,000 tickets, and Advanced at $1,430/month for 5,000 tickets. Warehouse managers, founders, finance leads, and seasonal contractors can view threads without triggering extra seat charges. The tradeoff is exposure to inbound spikes: shipping delays, carrier disruptions, or viral campaigns push ticket counts sharply upward even when headcount stays flat.",
+        "Per-seat annual pricing flips the risk profile. Tools such as LiveAgent Small ($15/agent/month annual), Freshdesk Growth ($19/agent/month annual), HappyFox Basic ($24/agent/month annual), Help Scout Standard ($25/user/month annual), Front Starter ($25/seat/month annual), Re:amaze Basic ($26/user/month annual), and Intercom Essential ($29/seat/month annual) charge per named login and generally absorb higher inquiry spikes without jumping base tiers. Shared-inbox tools such as Drag Starter ($12/user/month annual), HelpSpace Starter ($12/user/month annual), Missive Starter ($14/user/month annual), and SupportBee Startup ($17/seat/month annual) push the per-seat baseline lower for email-heavy workflows, while Mojo Helpdesk Team ($14/agent/month) targets structured ticketing and Plain Foundation ($45/user/month annual) serves higher-touch technical or B2B support teams. Live-chat-led tools follow the same seat pattern: Smartsupp Solo ($17/month annual), LiveChat Starter ($19/user/month annual), JivoChat Pro ($28/agent/month annual), and Olark Live Chat ($29/agent/month, with no AI included).",
+        "Flat workspace tiers cap seats in predictable steps. Crisp publishes four workspace tiers: Free ($0 for 2 seats), Mini ($45/month for 4 seats), Essentials ($95/month for 10 seats), and Plus ($295/month for 25 seats). For growing stores that sit neatly beneath a ceiling—say 8 agents on Essentials or 18 agents on Plus—flat workspace pricing often undercuts both ticket-volume and per-seat competitors by a wide margin. Finally, self-hosted open-source options—Chatwoot self-hosted OSS (versus $19/agent/month for Chatwoot Startups Cloud), FreeScout, osTicket, GLPI, and Frappe Helpdesk—carry a $0 software license fee, shifting total cost from vendor billing to server hosting, backups, patching, and IT staff time."
+      ],
+      "bullets": [
+        "Ticket-volume tiers favor low-volume or high-headcount teams where many part-time agents, agencies, or warehouse reviewers log into the inbox.",
+        "Per-seat annual licenses favor compact, high-output support teams handling thousands of order-status or return inquiries with steady staffing.",
+        "Flat workspace tiers deliver maximum cost certainty when your active user count stays comfortably under the 4-, 10-, or 25-seat cap.",
+        "Open-source self-hosting eliminates license spend entirely but requires dedicated operational ownership and written security vetting."
+      ]
+    },
+    {
+      "heading": "2. Effective Cost Per Ticket and Seat Break-Even Math",
+      "paragraphs": [
+        "Comparing a $550/month plan against a $25/user/month plan requires converting both quotes to the same decision variable. Start with Gorgias effective cost per ticket at full tier utilization based on published monthly rates: Starter costs $0.80 per ticket ($40 divided by 50), Basic drops to $0.30 per ticket ($90 divided by 300), Pro reaches $0.275 per ticket ($550 divided by 2,000), and Advanced sits at $0.286 per ticket ($1,430 divided by 5,000). Notice a subtle quirk in the published schedule: moving from Pro to Advanced actually raises the unit cost per ticket by $0.011 ($0.275 to $0.286), meaning buyers should not automatically assume bigger tiers yield deeper unit discounts.",
+        "Next, run the seat break-even ratio: divide the monthly ticket-tier price by each competitor's published per-seat rate. At 2,000 tickets/month (Gorgias Pro, $550/month), a per-seat tool without AI add-ons stays cheaper until your login count crosses that threshold. For example, Freshdesk Growth ($19/agent/month) costs less up to 28 agents ($532/month); Help Scout Standard ($25/user/month) hits exact parity at 22 users ($550/month); Re:amaze Basic ($26/user/month) stays cheaper up to 21 users ($546/month); Intercom Essential ($29/seat/month) stays cheaper up to 18 seats ($522/month); and LiveAgent Small ($15/agent/month) stays cheaper up to 36 agents ($540/month). Once you factor in Freshdesk's optional Freddy Copilot add-on at $29/agent/month ($48/agent/month combined), break-even against Gorgias Pro drops sharply to 11 agents ($528/month).",
+        "At 5,000 tickets/month (Gorgias Advanced, $1,430/month), seat break-even thresholds climb even further: 75 agents on Freshdesk Growth base, 57 users on Help Scout Standard base, 55 users exactly on Re:amaze Basic base, 49 seats on Intercom Essential base, and 29 agents on Freshdesk Growth plus Freddy Copilot. For small and mid-market stores with fewer than 25 logins, Crisp Plus ($295/month flat) creates the sharpest gap of all: it sits $255/month ($3,060/year) below Gorgias Pro and $1,135/month ($13,620/year) below Gorgias Advanced before any add-ons or AI charges."
+      ]
+    },
+    {
+      "heading": "3. How Per-Outcome AI Fees Quietly Turn Seat Plans Into Volume Plans",
+      "paragraphs": [
+        "Many procurement teams pick a per-seat platform specifically to avoid ticket-volume billing, only to reintroduce variable spend through usage-based AI agents. Unlike human seats, AI resolution pricing scales directly with customer contact volume and automation containment rate.",
+        "Four published AI pricing models illustrate the split. Intercom prices Fin AI at $0.99 per outcome on top of Essential's $29/seat/month annual base. Help Scout bills Envoy AI at $0.75 per resolution above Standard's $25/user/month annual base. Front lists its AI Agent starting from $0.39 per conversation above Starter's $25/seat/month annual base (final tier pricing depends on written quote). Re:amaze lists $0.85 per extra AI resolution on top of Basic's $26/user/month annual base; buyers must confirm in writing how many included resolutions, if any, ship in their quoted contract before multiplying total volume by $0.85.",
+        "By contrast, Freshdesk takes an agent-assist licensing approach on Growth: optional Freddy Copilot costs a flat $29/agent/month regardless of ticket count. That makes Freshdesk Growth plus Copilot far easier to forecast during a holiday rush than per-outcome AI billing—though a copilot speeds up human replies rather than resolving threads with zero agent touch. Meanwhile, Olark explicitly publishes no AI at $29/agent/month, which can actually simplify budgeting for brands that do not want automated customer-facing replies.",
+        "Look closely at an 8-agent store handling 2,000 monthly inquiries. At 40% AI resolution (800 resolved conversations/month), Intercom Essential jumps from $232/month base to $1,024/month ($12,288/year)—nearly double Gorgias Pro's $550/month base tier. Help Scout Standard rises from $200/month base to $800/month ($9,600/year). Front Starter rises from $200/month base to a $512/month starting floor ($6,144/year). Before approving any AI add-on, demand written definitions of what counts as a billable 'outcome' or 'resolution,' whether follow-up reopenings trigger double charges, and whether monthly spend caps exist."
+      ],
+      "bullets": [
+        "Ask every vendor for the exact billing trigger: customer silence timeout, explicit thumbs-up, thread closure, or zero-agent handoff.",
+        "Model three resolution scenarios—30%, 40%, and 50%—because higher bot performance increases your invoice even if customer satisfaction improves.",
+        "Separate AI spend from human seat budgets in internal reporting so teams evaluate cost per resolved ticket fairly against human labor savings.",
+        "Verify whether non-resolution spam, duplicate order emails, or automated carrier notices can ever consume paid AI quotas or ticket counts."
+      ]
+    },
+    {
+      "heading": "4. Seasonal Demand, Casual Viewers, and Hidden Licensing Friction",
+      "paragraphs": [
+        "E-commerce ticket volume is rarely flat across twelve months. Apparel, home goods, gifting, and consumer electronics brands often see Q4 volumes surge to double or triple their January-to-September baseline. On ticket-volume platforms, that seasonal spike triggers tier jumps—for example, moving from Pro ($550/month for 2,000 tickets) to Advanced ($1,430/month for 5,000 tickets). Before signing an annual Gorgias agreement, confirm in writing whether your contract lets you step down cleanly in January or forces a 12-month floor at peak commitment.",
+        "Per-seat platforms create the mirror-image trap: seat sprawl. Stores routinely hire seasonal weekend contractors, temporary returns coordinators, and external QA reviewers. Even when casual stakeholders only open a handful of tickets a month—a warehouse supervisor checking a damage photo or a founder reviewing VIP escalations—many entry-level annual plans require a full paid seat for each login. If six full-time agents are joined by two part-time agents and four occasional reviewers, licensing all 12 logins doubles your seat bill.",
+        "Also scrutinize what is excluded from headline software prices. SMS replies, phone minutes, carrier fees, WhatsApp template charges, dedicated implementation packages, and applicable sales tax or VAT sit outside base SaaS rates across almost every vendor. Comparing one quote that bundles email/chat only against another that estimates SMS volume produces a distorted shortlist. Normalize every quote to base software license subtotal first, then place messaging and tax allowances on separate budget lines."
+      ]
+    },
+    {
+      "heading": "5. When Open-Source Self-Hosting Makes Financial Sense",
+      "paragraphs": [
+        "Small brands with technical staff—or multi-store operators with strict data-ownership requirements—sometimes evaluate $0-license open-source helpdesks to escape both seat math and ticket caps. Chatwoot offers a direct comparison on its own pricing page: $19/agent/month for Startups Cloud versus $0 for self-hosted OSS. Other widely evaluated $0-license platforms include FreeScout (lightweight shared inbox), osTicket (classic email-to-ticket desk), GLPI (asset plus service desk), and Frappe Helpdesk (open-source ticketing framework).",
+        "Zero software license cost does not mean zero total cost of ownership. Self-hosting shifts uptime monitoring, TLS certificates, OS patching, database backups, email deliverability (SPF/DKIM/DMARC), and upgrade testing onto your engineering or DevOps team. For a 4-agent store without dedicated IT staff, saving $45/month over Crisp Mini or $76/month over four LiveChat Starter seats rarely justifies ongoing maintenance risk. For a 30-seat operation with existing cloud infrastructure and an in-house engineer, however, avoiding $5,400–$16,200/year in base seat licenses (from LiveAgent Small at $15/agent/month up to Plain Foundation at $45/user/month) or $17,160/year on Gorgias Advanced can produce a strong payback."
+      ]
+    },
+    {
+      "heading": "6. A Practical Five-Step Pre-Quote Checklist for E-commerce Buyers",
+      "paragraphs": [
+        "Before inviting vendors into live demos or issuing formal pricing requests, assemble a one-page volume profile from the past 12 months of inbox exports. Include your median monthly ticket count, highest single-month peak, count of duplicate or automated vendor alerts, exact count of full-time versus part-time versus read-only logins, and whether you actually need automated AI resolutions or simple agent-assist macros.",
+        "Send every shortlisted vendor the same written pricing worksheet rather than letting each sales rep frame the comparison on their preferred metric. Request annual versus monthly pricing rules, mid-term seat addition and removal terms, AI billing definitions with optional hard spend caps, data export formats upon exit, and confirmation of renewal price rules. Only after you hold comparable written quotes side by side should you choose your next platform."
+      ],
+      "bullets": [
+        "Measure real billable tickets separately from spam, out-of-office bounces, and order-confirmation loops.",
+        "Count named logins across support, warehouse, returns, billing, and leadership—not just full-time support hires.",
+        "Compare base license cost, AI variable cost, and messaging/tax exclusions as three separate budget rows.",
+        "Ask how downgrades work after Q4 peak season before committing to any 12-month prepayment.",
+        "Verify whether your existing order platform natively supplies order lookups inside the desk without requiring higher-priced plans."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: Verified Published Helpdesk Rates by Pricing Model (Checked 2026-12-20, USD)",
+      "headers": ["Platform", "Plan / Edition", "Pricing Model", "Published Base Rate", "AI / Seat Notes"],
+      "rows": [
+        ["Gorgias", "Starter", "Ticket volume / mo", "$40 / mo (50 tickets)", "Unlimited agents; $0.80/ticket at cap"],
+        ["Gorgias", "Basic", "Ticket volume / mo", "$90 / mo (300 tickets)", "Unlimited agents; $0.30/ticket at cap"],
+        ["Gorgias", "Pro", "Ticket volume / mo", "$550 / mo (2,000 tickets)", "Unlimited agents; $0.275/ticket at cap"],
+        ["Gorgias", "Advanced", "Ticket volume / mo", "$1,430 / mo (5,000 tickets)", "Unlimited agents; $0.286/ticket at cap"],
+        ["Crisp", "Free / Mini", "Flat workspace tier", "$0 (2 seats) / $45 (4 seats)", "Fixed seat ceilings per tier"],
+        ["Crisp", "Essentials / Plus", "Flat workspace tier", "$95 (10 seats) / $295 (25 seats)", "Fixed seat ceilings per tier"],
+        ["Freshdesk", "Growth", "Per agent (annual)", "$19 / agent / mo", "Optional Freddy Copilot: $29 / agent / mo"],
+        ["Intercom", "Essential / Helpdesk", "Per seat (annual)", "$29 / seat / mo", "Fin AI: $0.99 / outcome"],
+        ["Help Scout", "Standard", "Per user (annual)", "$25 / user / mo", "Envoy AI: $0.75 / resolution"],
+        ["Front", "Starter", "Per seat (annual)", "$25 / seat / mo", "AI Agent from $0.39 / conversation"],
+        ["Re:amaze", "Basic", "Per user (annual)", "$26 / user / mo", "$0.85 / extra AI resolution"],
+        ["Drag / HelpSpace", "Starter", "Per user (annual)", "$12 / user / mo", "Low-cost shared-inbox entry tiers"],
+        ["Missive / Mojo", "Starter / Team", "Per user / agent", "$14 / user or agent / mo", "Missive annual; Mojo published Team rate"],
+        ["LiveAgent / SupportBee", "Small / Startup", "Per agent / seat (annual)", "$15 / $17 per mo", "Full-suite (LiveAgent) vs email inbox"],
+        ["LiveChat / Chatwoot", "Starter / Cloud", "Per user / agent", "$19 / mo", "Chatwoot also offers $0 self-hosted OSS"],
+        ["HappyFox / Plain", "Basic / Foundation", "Per agent / user (annual)", "$24 / $45 per mo", "Structured B2B and ticketing workflows"],
+        ["Smartsupp / JivoChat / Olark", "Solo / Pro / Live Chat", "Live chat seat rates", "$17 / $28 / $29 per mo", "Smartsupp/JivoChat annual; Olark no AI"],
+        ["FreeScout / osTicket / GLPI / Frappe", "Open source", "Self-hosted license", "$0 software license", "Hosting, backups & IT labor excluded"]
+      ]
+    },
+    {
+      "title": "Table 2: Exact Seat Break-Even Counts vs. Gorgias Ticket Tiers (Base Rates, Before AI Fees)",
+      "headers": ["Per-Seat Platform & Rate", "vs. Gorgias Pro ($550 / 2,000 tix)", "Max Cheaper Seats (Pro)", "vs. Gorgias Advanced ($1,430 / 5,000 tix)", "Max Cheaper Seats (Adv)"],
+      "rows": [
+        ["Drag / HelpSpace ($12/mo)", "$550 / $12 = 45.83", "45 seats ($540/mo)", "$1,430 / $12 = 119.17", "119 seats ($1,428/mo)"],
+        ["Missive / Mojo ($14/mo)", "$550 / $14 = 39.29", "39 seats ($546/mo)", "$1,430 / $14 = 102.14", "102 seats ($1,428/mo)"],
+        ["LiveAgent Small ($15/mo)", "$550 / $15 = 36.67", "36 seats ($540/mo)", "$1,430 / $15 = 95.33", "95 seats ($1,425/mo)"],
+        ["SupportBee Startup ($17/mo)", "$550 / $17 = 32.35", "32 seats ($544/mo)", "$1,430 / $17 = 84.12", "84 seats ($1,428/mo)"],
+        ["Freshdesk Growth base ($19/mo)", "$550 / $19 = 28.95", "28 seats ($532/mo)", "$1,430 / $19 = 75.26", "75 seats ($1,425/mo)"],
+        ["HappyFox Basic ($24/mo)", "$550 / $24 = 22.92", "22 seats ($528/mo)", "$1,430 / $24 = 59.58", "59 seats ($1,416/mo)"],
+        ["Help Scout Standard ($25/mo)", "$550 / $25 = 22.00", "22 seats (exact parity: $550)", "$1,430 / $25 = 57.20", "57 seats ($1,425/mo)"],
+        ["Re:amaze Basic ($26/mo)", "$550 / $26 = 21.15", "21 seats ($546/mo)", "$1,430 / $26 = 55.00", "55 seats (exact parity: $1,430)"],
+        ["Intercom Essential ($29/mo)", "$550 / $29 = 18.97", "18 seats ($522/mo)", "$1,430 / $29 = 49.31", "49 seats ($1,421/mo)"],
+        ["Plain Foundation ($45/mo)", "$550 / $45 = 12.22", "12 seats ($540/mo)", "$1,430 / $45 = 31.78", "31 seats ($1,395/mo)"],
+        ["Freshdesk Growth + Copilot ($48/mo)", "$550 / $48 = 11.46", "11 seats ($528/mo)", "$1,430 / $48 = 29.79", "29 seats ($1,392/mo)"]
+      ]
+    },
+    {
+      "title": "Table 3: AI Billing Sensitivity for an 8-Agent Store at 2,000 Monthly Inquiries (USD / Month)",
+      "headers": ["Platform Combination", "Base (8 Logins)", "30% AI (600/mo)", "40% AI (800/mo)", "50% AI (1,000/mo)"],
+      "rows": [
+        ["Intercom Essential ($29) + Fin AI ($0.99/outcome)", "$232", "$826", "$1,024", "$1,222"],
+        ["Re:amaze Basic ($26) + extra AI ($0.85)*", "$208", "$718*", "$888*", "$1,058*"],
+        ["Help Scout Standard ($25) + Envoy AI ($0.75)", "$200", "$650", "$800", "$950"],
+        ["Front Starter ($25) + AI Agent (from $0.39 floor)**", "$200", "$434**", "$512**", "$590**"],
+        ["Freshdesk Growth ($19) + Freddy Copilot ($29/agent)", "$152 base / $384 w/Copilot", "$384 flat", "$384 flat", "$384 flat"],
+        ["Gorgias Pro (2,000 tickets, unlimited agents)", "$550", "$550 base tier", "$550 base tier", "$550 base tier"],
+        ["Crisp Essentials (up to 10 seats flat)", "$95", "$95 base tier", "$95 base tier", "$95 base tier"]
+      ]
+    },
+    {
+      "title": "Table 4: Harborline Case Study — Annualized Published Software Subtotals (12 Logins, Seasonal Volume)",
+      "headers": ["Scenario (Illustrative)", "Base License / Year", "Variable AI Add-On / Year*", "Combined Subtotal / Year", "Notes & Contract Caveats"],
+      "rows": [
+        ["Crisp Plus (up to 25 seats)", "$3,540", "$0", "$3,540", "13 spare seats left for growth"],
+        ["Crisp Essentials (if capped at 10 logins)", "$1,140", "$0", "$1,140", "Excludes 2 occasional viewers"],
+        ["Freshdesk Growth (12 seats, no Copilot)", "$2,736", "$0", "$2,736", "Annual billing; no AI agent"],
+        ["Freshdesk Growth (12) + Copilot (6 core)", "$2,736", "$2,088 (fixed)", "$4,824", "Verify mixed add-on licensing"],
+        ["Freshdesk Growth (12) + Copilot (all 12)", "$2,736", "$4,176 (fixed)", "$6,912", "Flat regardless of peak tickets"],
+        ["Front Starter (12) + AI (9,900 × $0.39 floor)", "$3,600", "$3,861 floor", "$7,461 floor", "Published AI rate is a starting floor"],
+        ["Gorgias (9 mo Pro + 3 mo Advanced)", "$9,240", "$0", "$9,240", "Avg $770/mo; verify step-down terms"],
+        ["Help Scout (12) + Envoy AI (9,900 × $0.75)", "$3,600", "$7,425", "$11,025", "Assumes 30% resolution year-round"],
+        ["Intercom (12) + Fin AI (9,900 × $0.99)", "$4,176", "$9,801", "$13,977", "Highest modeled spend with AI"],
+        ["Self-hosted OSS (Chatwoot / FreeScout / etc.)", "$0 license", "$0", "$0 license", "Hosting, patching & IT excluded"]
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Worked Numerical Case Study: Harborline Home Goods (Illustrative 12-Month Budget)",
+    "paragraphs": [
+      "Harborline Home Goods is an illustrative mid-size direct-to-consumer brand modeled exclusively with verified 2026-12-20 published rates. Its support footprint includes 6 full-time agents, 2 weekend part-time agents, and 4 occasional internal viewers (warehouse manager, operations lead, founder, and marketing lead)—12 named logins in total. Ticket volume follows a classic retail pattern: 9 regular months averaging 2,000 tickets/month (18,000 tickets) and 3 Q4 peak months from October through December averaging 5,000 tickets/month (15,000 tickets), totaling 33,000 tickets per year.",
+      "First, consider Gorgias without AI add-ons. Nine months on Pro ($550/month) cost $4,950, and three peak months on Advanced ($1,430/month) cost $4,290—a combined annual software subtotal of $9,240 (averaging $770/month). All 12 logins are included at zero extra charge, though the brand must confirm in writing that it can drop back from Advanced to Pro in January without hitting an annual tier floor. By comparison, putting all 12 logins on annual base seat plans without AI produces far lower starting numbers: Drag Starter costs $1,728/year (12 × $12 × 12), Missive Starter costs $2,016/year (12 × $14 × 12), LiveAgent Small costs $2,160/year (12 × $15 × 12), SupportBee Startup costs $2,448/year (12 × $17 × 12), and Freshdesk Growth costs $2,736/year (12 × $19 × 12). Crisp Plus—at a flat $295/month for up to 25 seats—comes to $3,540/year while leaving 13 spare logins for future hires. If two occasional viewers simply receive forwarded summaries rather than accounts, Crisp Essentials ($95/month for up to 10 seats) drops to $1,140/year.",
+      "Next, layer realistic AI automation onto that same 33,000-ticket year. Assume AI resolves 30% of inquiries: 600/month during the 9 regular months (5,400) and 1,500/month during Q4 peak (4,500), totaling 9,900 resolved conversations annually. Under Intercom Essential, base seats cost $4,176/year (12 × $29 × 12) and Fin AI adds $9,801/year (9,900 × $0.99), pushing total spend to $13,977/year—51% higher than Gorgias's $9,240/year base scenario. Under Help Scout Standard, base seats cost $3,600/year (12 × $25 × 12) and Envoy AI adds $7,425/year (9,900 × $0.75), totaling $11,025/year. Under Front Starter, base seats cost $3,600/year and AI Agent adds a starting floor of $3,861/year (9,900 × $0.39), totaling at least $7,461/year before higher volume tier rules. Freshdesk Growth avoids per-resolution surprises altogether: adding Freddy Copilot to the 6 core agents only adds $2,088/year (6 × $29 × 12) for a $4,824/year subtotal (if mixed add-on licensing is allowed in the quote), or $6,912/year with Copilot on all 12 logins.",
+      "Note on Table 3 & 4 footnotes: (*) Re:amaze's published rate of $0.85 applies to extra AI resolutions beyond any plan-included allotment; Table 3 illustrates the upper-bound figure assuming zero included resolutions so buyers do not under-budget before checking a written quote. (**) Front publishes AI Agent pricing 'from $0.39/conversation'; actual unit rates must be verified on a written quote. Self-hosted open-source options (Chatwoot OSS, FreeScout, osTicket, GLPI, Frappe Helpdesk) sit at $0 software license cost, but hosting, monitoring, backups, and staff administration must be priced separately. All figures exclude taxes, SMS, voice, WhatsApp pass-through charges, and custom migration fees."
+    ]
+  },
+  "faqs": [
+    {
+      "q": "When is ticket-volume pricing actually cheaper than per-seat licensing?",
+      "a": "Ticket-volume billing wins when your team has many logins relative to ticket count—for instance, 23+ occasional or full-time users sharing 2,000 monthly tickets compared against Help Scout Standard ($25/user/month annual), or 29+ agents compared against Freshdesk Growth ($19/agent/month annual). It also helps when you run heavy agency, warehouse, or part-time holiday staffing and want everyone viewing real customer threads."
+    },
+    {
+      "q": "Why does Gorgias Advanced cost more per ticket than Gorgias Pro on published rates?",
+      "a": "Based on official rates checked 2026-12-20, Pro is $550/month for 2,000 tickets ($0.275/ticket) while Advanced is $1,430/month for 5,000 tickets ($0.286/ticket)—a $0.011/ticket increase at the listed tier cap. Always calculate unit cost per tier rather than assuming higher-tier bundles automatically discount every ticket."
+    },
+    {
+      "q": "Does Crisp Plus charge extra when we add a 15th or 22nd support agent?",
+      "a": "On Crisp's published workspace tiers, Plus is $295/month flat for up to 25 seats, Essentials is $95/month flat for up to 10 seats, Mini is $45/month for 4 seats, and Free covers 2 seats. As long as your active seat count stays within the tier ceiling—and excluding optional add-ons or usage fees—adding seats does not raise the base workspace rate."
+    },
+    {
+      "q": "Are per-outcome AI fees better for budgets than flat per-agent AI copilots?",
+      "a": "Per-outcome pricing (such as Intercom Fin AI at $0.99/outcome or Help Scout Envoy AI at $0.75/resolution) aligns spend with automated deflections but creates variable monthly bills during seasonal spikes. A flat per-agent copilot (such as Freshdesk Freddy Copilot at $29/agent/month) keeps spend predictable year-round, though it assists human agents instead of replacing them outright."
+    },
+    {
+      "q": "What should we confirm before comparing Re:amaze or Front AI pricing in a spreadsheet?",
+      "a": "Confirm the exact included quota and tier terms in writing. Re:amaze publishes '$0.85/extra AI resolution,' so clarify how many resolutions are included on your quoted Basic contract. Front publishes 'from $0.39/conversation,' meaning actual pricing can exceed the floor rate depending on volume, contract term, or deployment options."
+    },
+    {
+      "q": "Do published helpdesk prices include SMS, voice calls, or sales taxes?",
+      "a": "No. Published base SaaS rates cover core software licensing only. Taxes (VAT/GST/sales tax), SMS and MMS messaging, phone minutes, WhatsApp carrier fees, optional paid add-ons, and custom onboarding services are billed separately and must appear as separate rows in your procurement quote comparison."
+    },
+    {
+      "q": "Is self-hosted open-source helpdesk software really free for an e-commerce store?",
+      "a": "The software license is $0 for Chatwoot self-hosted OSS, FreeScout, osTicket, GLPI, and Frappe Helpdesk. However, real operational cost includes server hosting, SSL certificates, email deliverability configuration, security patching, backup storage, and engineering hours. It pays off fastest for larger teams that already employ technical staff to run internal web apps."
+    }
+  ],
+  "sources": [
+    { "label": "Gorgias Official Pricing", "url": "https://www.gorgias.com/pricing" },
+    { "label": "Intercom Official Pricing", "url": "https://www.intercom.com/pricing" },
+    { "label": "Help Scout Official Pricing", "url": "https://www.helpscout.com/pricing/" },
+    { "label": "Freshdesk Official Pricing", "url": "https://www.freshworks.com/freshdesk/pricing/" },
+    { "label": "Front Official Pricing", "url": "https://front.com/pricing" },
+    { "label": "Re:amaze Official Pricing", "url": "https://www.reamaze.com/pricing" },
+    { "label": "Crisp Official Pricing", "url": "https://crisp.chat/en/pricing/" },
+    { "label": "LiveAgent Official Pricing", "url": "https://www.liveagent.com/pricing/" },
+    { "label": "LiveChat Official Pricing", "url": "https://www.livechat.com/pricing/" },
+    { "label": "Chatwoot Official Pricing", "url": "https://www.chatwoot.com/pricing" },
+    { "label": "HappyFox Official Pricing", "url": "https://www.happyfox.com/help-desk-price/" },
+    { "label": "Plain Official Pricing", "url": "https://www.plain.com/pricing" },
+    { "label": "Drag Official Pricing", "url": "https://www.dragapp.com/pricing/" },
+    { "label": "Missive Official Pricing", "url": "https://missiveapp.com/pricing" },
+    { "label": "FreeScout Official Site", "url": "https://freescout.net/" }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "slug": "ai-resolution-pricing-traps",
+  "title": "AI Resolution Fees: Budgeting $0.39–$0.99 Per Automated Ticket",
+  "summary": "Exact annual math comparing Intercom Fin ($0.99/outcome), Help Scout Envoy ($0.75/resolution), Re:amaze ($0.85/extra AI resolution), Front AI Agent (from $0.39/conversation), and Freshdesk Freddy Copilot ($29/agent/mo optional), plus zero-AI baselines.",
+  "updatedAt": "2026-12-20",
+  "readMinutes": 8,
+  "intro": [
+    "Automated support promises to flatten hiring curves, yet metered AI billing often replaces a predictable seat subscription with a variable invoice that scales every time customer traffic rises. Between $0.39 per conversation and $0.99 per outcome, usage charges can grow to 5×, 8×, or even 11× a team's base helpdesk license without hiring a single additional agent.",
+    "This guide models the exact published AI pricing mechanics of five major platforms—Intercom Fin AI, Help Scout Envoy AI, Re:amaze extra AI resolutions, Front AI Agent, and Freshdesk Freddy Copilot—side by side against zero-AI baselines like Olark Live Chat, LiveAgent Small, Crisp, and self-hosted Chatwoot. Every rate was verified on official vendor pricing pages on 2026-12-20.",
+    "Disclaimer: All amounts are USD estimates for internal budgeting only. Published base rates exclude taxes, SMS, voice/telephony charges, messaging channel fees, custom add-ons, overages, onboarding, included trial credits, and billing-frequency differences unless noted. Front's $0.39 rate is a published floor ('from $0.39/conversation'), and Re:amaze's $0.85 applies to extra AI resolutions beyond any quote-specific allowance. Written vendor quotes always govern final billing."
+  ],
+  "sections": [
+    {
+      "heading": "Why Metered AI Fees Flip Traditional Helpdesk Budgets",
+      "paragraphs": [
+        "Under classic per-seat software billing, support cost tracks headcount. Double your customer inquiries during a seasonal launch while keeping the same 8 agents, and your helpdesk software bill stays flat. Under outcome-based or conversation-based AI pricing, your software invoice moves directly with incoming demand and automation adoption—meaning successful deflection actually raises your vendor invoice.",
+        "That structure is not inherently bad. If automated replies genuinely resolve complex tickets without damaging satisfaction or forcing customers to open a second thread, paying $0.39 to $0.99 can still be far cheaper than handling those inquiries with human staff. The procurement trap occurs when finance approves only the $25–$29/seat/mo headline rate, leaves AI automation uncapped, and discovers in month four that variable AI fees account for 80% to 90% of the total bill."
+      ],
+      "bullets": [
+        "Outcome / resolution billing: Intercom Fin AI ($0.99/outcome), Help Scout Envoy AI ($0.75/resolution), and Re:amaze ($0.85/extra AI resolution) charge per resolved or completed AI interaction.",
+        "Conversation floor billing: Front AI Agent starts from $0.39/conversation on top of Front Starter ($25/seat/mo annual); confirm the exact rate quoted for your volume and use case.",
+        "Flat per-agent copilot billing: Freshdesk offers Freddy Copilot as an optional $29/agent/mo add-on on top of Growth ($19/agent/mo annual), fixing software cost regardless of ticket volume.",
+        "Zero-AI baselines: Olark Live Chat ($29/agent/mo, no AI), Chatwoot self-hosted OSS ($0 software license), and Crisp flat tiers ($0–$295/mo) keep software spend independent of AI volume."
+      ]
+    },
+    {
+      "heading": "Five Procurement Traps Hidden Inside Per-Resolution Contracts",
+      "paragraphs": [
+        "Unit rates alone tell only half the story. Two vendors quoting similar per-event prices can generate wildly different monthly invoices depending on how each contract defines a billable event, treats follow-up messages, and handles peak spikes. Before turning on automated replies in production, audit these five recurring traps."
+      ],
+      "bullets": [
+        "Trap 1 — Uncapped billable definitions ('conversation' vs. 'outcome' vs. 'resolution'): A loose definition that counts unanswered messages, spam pings, 'thank you' closers, or bot handoffs toward a billed event quietly inflates volume. Demand written exclusions for spam, duplicates, abandoned chats, and human-escalated tickets.",
+        "Trap 2 — Paying full price for low-value tickets: Auto-answering a complex warranty triage and auto-answering 'Where is my password reset email?' cost the exact same $0.75 or $0.99 unit price unless you route trivial self-service pings to static help articles or order-status pages first.",
+        "Trap 3 — The re-open double-billing risk: If a customer accepts an AI answer, waits past the vendor's attribution window, and writes back two days later asking the same question, a team may pay both the AI fee and human handling time on the follow-up ticket. Test this window explicitly during a 30-day pilot.",
+        "Trap 4 — 'From' floor rates and extra-resolution allowances: Front publishes AI Agent pricing 'from $0.39/conversation,' and Re:amaze lists '$0.85/extra AI resolution.' Budgeting solely on the floor rate without confirming volume tiers, minimum commitments, or exact included credits can understate real Year-1 invoices.",
+        "Trap 5 — Seasonal launch spikes without hard spending caps: A product drop or holiday sale that temporarily doubles incoming conversations can generate a single-month AI bill larger than an entire year of base seat licenses. Ask whether the vendor supports hard monthly dollar caps that route overflow back to human agents."
+      ]
+    },
+    {
+      "heading": "Metered AI vs. Flat Per-Agent Copilot: Comparing Economics Honestly",
+      "paragraphs": [
+        "Buyers frequently ask: 'At what volume is Freshdesk Freddy Copilot ($29/agent/mo) cheaper than Intercom Fin ($0.99), Help Scout Envoy ($0.75), Re:amaze ($0.85), or Front AI Agent (from $0.39)?' Mathematically, the break-even points are surprisingly low. For an 8-agent team paying $232/mo for Freddy Copilot, just 235 Intercom Fin outcomes ($232.65), 273 Re:amaze extra resolutions ($232.05), 310 Help Scout Envoy resolutions ($232.50), or 595 Front AI Agent conversations at the $0.39 floor ($232.05) match the entire monthly Copilot fee.",
+        "When you include base seat prices as well (Freshdesk Growth + Copilot = $48/agent/mo, or $384/mo for 8 agents), the break-even points drop even further: 154 Intercom Fin outcomes/mo on top of Intercom's $232/mo base, 208 Re:amaze extra resolutions/mo on top of $208/mo base, 246 Help Scout Envoy resolutions/mo on top of $200/mo base, or 472 Front conversations/mo at $0.39 on top of $200/mo base.",
+        "However, an honest procurement review must separate software cost from labor output. Freddy Copilot is an agent-assist add-on designed to help human agents draft replies and summarize threads faster; it does not eliminate the human seat responding to the customer. By contrast, Fin, Envoy, Re:amaze AI, and Front AI Agent target autonomous resolution of inbound conversations. Comparing them strictly on software spend favors flat Copilot pricing, whereas comparing total support cost per resolved ticket requires measuring actual pilot deflection rate, reopen rate, and customer satisfaction."
+      ]
+    },
+    {
+      "heading": "Comparing Variable AI Spend Against Ticket-Volume and Zero-AI Plans",
+      "paragraphs": [
+        "For ecommerce teams weighing metered AI against ticket-volume plans like Gorgias, exact volume crossovers matter. Gorgias Pro ($550/mo = $6,600/yr) covers up to 2,000 total monthly tickets with unlimited agents. An 8-agent team on Intercom Essential ($2,784/yr base) only has $3,816/yr of headroom before reaching Gorgias Pro's base annual bill—which equals roughly 322 Fin outcomes per month (3,855 outcomes/yr) at $0.99 each. Above that point, Intercom base plus Fin costs more in vendor software fees than Gorgias Pro's 2,000-ticket tier, though buyers must check whether Gorgias charges separately for any AI automation add-on outside its base ticket tier.",
+        "Teams that prefer complete budget predictability—or operate in regulated industries where unreviewed AI replies create unacceptable legal or safety liability—often avoid metered AI resolution tools altogether. Olark Live Chat ($29/agent/mo, no AI) sets an 8-seat baseline at $2,784/yr. Crisp Essentials covers up to 10 seats for $1,140/yr flat ($95/mo). LiveAgent Small covers 8 seats for $1,440/yr annual. Self-hosted Chatwoot OSS, FreeScout, osTicket, and GLPI eliminate software license fees entirely, leaving only internal hosting, backups, and engineering upkeep."
+      ]
+    },
+    {
+      "heading": "A Practical Formula to Stress-Test Your AI Budget Before Signing",
+      "paragraphs": [
+        "Never bring a single 'expected' monthly number to your CFO or budget approver. Always present a three-scenario band built from verified ticket logs over the past 12 months—separating repeatable FAQ volume from complex multi-turn tickets."
+      ],
+      "bullets": [
+        "Low adoption / baseline scenario: Model 20% of monthly inbound conversations handled by AI using the published per-event rate plus full annual seat subscriptions.",
+        "Target adoption scenario: Model 40% automation on average monthly volume, checking what share of total software spend shifts from fixed seats to variable AI.",
+        "Peak-month shock scenario: Multiply your busiest historical month (e.g., holiday sale or launch) by your target automation rate, then add a 10% re-open or dispute buffer to measure worst-case monthly cash flow.",
+        "Human-quality gate: Track 7-day reopen rate and customer satisfaction separately on AI-resolved threads versus human-resolved threads before raising automated traffic limits."
+      ]
+    },
+    {
+      "heading": "Six Contract Clauses to Request Before Enabling Metered AI",
+      "paragraphs": [
+        "Because metered AI usage can double a quarterly bill without changing seat counts, procurement teams should negotiate written guardrails before moving past a sandbox or pilot phase."
+      ],
+      "bullets": [
+        "Precise billable event definition: Exclude spam, blank greetings, internal test chats, duplicate submissions, auto-responders, and threads escalated to a human before final confirmation.",
+        "Re-open and repeat-question credit: Specify how many hours or days a customer has to reply and request a human before an AI resolution fee is reversed or waived.",
+        "Hard monthly budget cap: Require an automated ceiling (for example, $1,000/mo or 1,500 resolutions/mo) with instant alerts at 75% and 90% and safe fallback to the human queue.",
+        "Verified included allowances: Confirm in writing how many free trial or monthly included AI resolutions are bundled, if any, before the $0.75, $0.85, or $0.99 extra rate starts.",
+        "No automatic annual commitment uplift: Ensure high AI consumption during a peak promo month does not lock in a higher minimum monthly commit for the remainder of the year.",
+        "Itemized monthly export: Require raw CSV/API logs of every billed AI event ID, timestamp, channel, and resolution reason so finance can audit invoices against ticket history."
+      ]
+    },
+    {
+      "heading": "Methodology & USD Estimate Disclaimer",
+      "paragraphs": [
+        "Every vendor rate in this analysis comes directly from the verified official pricing pages linked below, checked on 2026-12-20. All monthly totals, annual totals, percentages, and break-even counts are straight arithmetic calculations from those listed rates, with rounding explicitly shown for whole ticket counts. No unpublished enterprise discounts, assumed free resolution tiers, or unverified channel charges are factored in.",
+        "Important disclaimer: All dollar figures are USD estimates for internal budgeting and evaluation only. Base rates exclude taxes, SMS, voice/telephony charges, carrier or messaging fees, optional add-ons, onboarding, and billing-cycle differences. Written vendor quotes and executed contracts always govern actual charges."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: Verified AI Pricing Models & Base Seat Requirements (Checked 2026-12-20)",
+      "headers": [
+        "Platform & Base Plan",
+        "Base Seat Rate (USD)",
+        "Published AI Pricing",
+        "Contract Detail to Verify",
+        "8-Seat Annual Base"
+      ],
+      "rows": [
+        ["Intercom Essential / Helpdesk", "$29 / seat / mo (annual)", "Fin AI: $0.99 / outcome", "Exact 'outcome' & reopen window", "$2,784"],
+        ["Help Scout Standard", "$25 / user / mo (annual)", "Envoy AI: $0.75 / resolution", "Exact 'resolution' & exclusions", "$2,400"],
+        ["Re:amaze Basic", "$26 / user / mo (annual)", "$0.85 / extra AI resolution", "Included quota before 'extra' starts", "$2,496"],
+        ["Front Starter", "$25 / seat / mo (annual)", "AI Agent: from $0.39 / conv", "Actual quoted tier above $0.39 floor", "$2,400"],
+        ["Freshdesk Growth", "$19 / agent / mo (annual)", "Freddy Copilot: +$29 / agent / mo opt.", "Agent-assist, not autonomous resolution", "$1,824 (+ $2,784 opt.)"],
+        ["Olark Live Chat", "$29 / agent / mo", "No AI listed", "Human-only baseline; check billing cycle", "$2,784"],
+        ["LiveAgent Small", "$15 / agent / mo (annual)", "No metered AI fee listed here", "Baseline low-cost seat benchmark", "$1,440"],
+        ["Chatwoot Startups Cloud", "$19 / agent / mo", "$0 self-hosted OSS option", "Internal hosting & ops budgeted separately", "$1,824 ($0 OSS)"]
+      ]
+    },
+    {
+      "title": "Table 2: Standalone Monthly & Annual AI Fee Curves (AI Fee Only, Excludes Base Seats)",
+      "headers": [
+        "Monthly Billable AI Events",
+        "Front AI (from $0.39 floor)",
+        "Help Scout Envoy ($0.75)",
+        "Re:amaze Extra ($0.85)",
+        "Intercom Fin ($0.99)",
+        "Ref: 8-Agent Copilot ($232/mo)"
+      ],
+      "rows": [
+        ["200 / mo (2,400 / yr)", "$78 / mo ($936 / yr)", "$150 / mo ($1,800 / yr)", "$170 / mo ($2,040 / yr)", "$198 / mo ($2,376 / yr)", "$232 / mo ($2,784 / yr)"],
+        ["500 / mo (6,000 / yr)", "$195 / mo ($2,340 / yr)", "$375 / mo ($4,500 / yr)", "$425 / mo ($5,100 / yr)", "$495 / mo ($5,940 / yr)", "$232 / mo ($2,784 / yr)"],
+        ["1,000 / mo (12,000 / yr)", "$390 / mo ($4,680 / yr)", "$750 / mo ($9,000 / yr)", "$850 / mo ($10,200 / yr)", "$990 / mo ($11,880 / yr)", "$232 / mo ($2,784 / yr)"],
+        ["2,500 / mo (30,000 / yr)", "$975 / mo ($11,700 / yr)", "$1,875 / mo ($22,500 / yr)", "$2,125 / mo ($25,500 / yr)", "$2,475 / mo ($29,700 / yr)", "$232 / mo ($2,784 / yr)"],
+        ["5,000 / mo (60,000 / yr)", "$1,950 / mo ($23,400 / yr)", "$3,750 / mo ($45,000 / yr)", "$4,250 / mo ($51,000 / yr)", "$4,950 / mo ($59,400 / yr)", "$232 / mo ($2,784 / yr)"],
+        ["10,000 / mo (120,000 / yr)", "$3,900 / mo ($46,800 / yr)", "$7,500 / mo ($90,000 / yr)", "$8,500 / mo ($102,000 / yr)", "$9,900 / mo ($118,800 / yr)", "$232 / mo ($2,784 / yr)"]
+      ]
+    },
+    {
+      "title": "Table 3: Combined Annual Budget for an 8-Agent Team (Base Seats + AI Fees, Excludes Taxes/Add-Ons)",
+      "headers": [
+        "Monthly Billable AI Events",
+        "Front + $0.39 Floor",
+        "Help Scout + Envoy",
+        "Re:amaze + Extra AI*",
+        "Intercom + Fin AI",
+        "Freshdesk + Copilot (Fixed)"
+      ],
+      "rows": [
+        ["0 / mo (human only)", "$2,400", "$2,400", "$2,496", "$2,784", "$4,608"],
+        ["500 / mo (6,000 / yr)", "$4,740", "$6,900", "$7,596", "$8,724", "$4,608"],
+        ["1,500 / mo (18,000 / yr)", "$9,420", "$15,900", "$17,796", "$20,604", "$4,608"],
+        ["3,000 / mo (36,000 / yr)", "$16,440", "$29,400", "$33,096", "$38,424", "$4,608"],
+        ["6,000 / mo (72,000 / yr)", "$30,480", "$56,400", "$63,696", "$74,064", "$4,608"]
+      ]
+    },
+    {
+      "title": "Table 4: Monthly Break-Even AI Event Counts vs. Fixed Freddy Copilot ($29/agent/mo Add-On Only)",
+      "headers": [
+        "Team Size",
+        "Monthly Copilot Fee",
+        "Front ($0.39 floor)",
+        "Help Scout ($0.75)",
+        "Re:amaze ($0.85)",
+        "Intercom ($0.99)"
+      ],
+      "rows": [
+        ["4 agents", "$116 / mo", "298 convs / mo", "155 resolutions / mo", "137 extra res / mo", "118 outcomes / mo"],
+        ["8 agents", "$232 / mo", "595 convs / mo", "310 resolutions / mo", "273 extra res / mo", "235 outcomes / mo"],
+        ["12 agents", "$348 / mo", "893 convs / mo", "464 resolutions / mo", "410 extra res / mo", "352 outcomes / mo"],
+        ["20 agents", "$580 / mo", "1,488 convs / mo", "774 resolutions / mo", "683 extra res / mo", "586 outcomes / mo"]
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Worked Numerical Case Study: 8 Agents Handling 4,000 Conversations/Month Across 20%–60% Automation",
+    "paragraphs": [
+      "Consider a B2B SaaS company running an 8-agent support desk with 4,000 incoming customer conversations per month (48,000 conversations/year). Leadership wants to automate routine billing, onboarding, and configuration questions without increasing headcount. Ignoring taxes, SMS, voice, and any vendor-specific free allowances, assume first that 40% of inbound volume—1,600 conversations/mo, or 19,200/yr—becomes a billable AI event. On Intercom Essential + Fin ($2,784 base + 19,200 × $0.99 = $19,008), annual spend reaches $21,792/yr: Fin AI alone makes up 87.2% of the invoice. On Re:amaze Basic assuming all 19,200 count as extra ($2,496 base + $16,320), the total is $18,816/yr (86.7% AI). On Help Scout Standard + Envoy ($2,400 base + $14,400), total spend is $16,800/yr (85.7% AI). On Front Starter at the published $0.39 floor ($2,400 base + $7,488), total spend is $9,888/yr (75.7% AI)—still more than 4× the base seat subscription.",
+      "Now test the adoption swing from 20% to 60% on Intercom Essential + Fin, keeping the same 8 agents and 4,000 monthly conversations. At 20% automation (800 outcomes/mo = 9,600/yr), Intercom bills $2,784 + $9,504 = $12,288/yr. At 60% automation (2,400 outcomes/mo = 28,800/yr), Intercom bills $2,784 + $28,512 = $31,296/yr—more than 11× the $2,784 base seat bill. By comparison, Freshdesk Growth + Freddy Copilot for all 8 agents holds completely flat at 8 × ($19 + $29) × 12 = $4,608/yr (remembering that Copilot assists agents rather than replacing them), and Olark Live Chat without AI stays flat at $2,784/yr.",
+      "Finally, add a single peak-month shock to simulate a major product launch: traffic doubles to 8,000 conversations in month ten, and 50% (4,000 events) trigger Fin AI outcomes. That single month generates $3,960 in Fin AI charges plus $232 in base seat fees, totaling $4,192 in one month—1.5× the entire year of base seat licenses. Worse, if 10% of those 4,000 events were low-value status pings or reopened threads that still triggered billing, $396 in that single month bought zero net reduction in agent workload. Stress-testing peak months and unit definitions before signing is the simplest way to turn AI automation from a surprise budget overrun into a measured return on spend."
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Why can AI resolution fees quickly exceed base helpdesk seat subscriptions?",
+      "a": "Base seats run $19 to $29/agent/mo on the metered platforms studied here, meaning 8 agents pay $2,400 to $2,784/yr for base access. At $0.75 to $0.99 per automated event, just 250 to 300 billable AI events per month matches the entire base seat subscription—and at 1,600 events/mo, AI fees account for 85% to 87% of total annual spend."
+    },
+    {
+      "q": "Is Front AI Agent always the cheapest metered AI option at $0.39?",
+      "a": "On published pricing, Front lists AI Agent 'from $0.39/conversation,' which is the lowest starting unit rate among the four metered platforms verified on 2026-12-20. However, 'from' indicates a floor price rather than a guaranteed flat rate for every customer. Confirm your exact contracted rate, billable conversation definition, and minimum volume terms in writing before finalizing a budget."
+    },
+    {
+      "q": "What does 'extra AI resolution' mean on Re:amaze's $0.85 published rate?",
+      "a": "Re:amaze lists Basic at $26/user/mo annual plus $0.85 per extra AI resolution. Our worst-case budget tables model every event at $0.85 so teams do not under-budget; if your written quote includes a starter allowance of monthly AI resolutions before extra billing starts, subtract only that contracted allowance when preparing internal forecasts."
+    },
+    {
+      "q": "At what volume does Freshdesk Freddy Copilot ($29/agent/mo) cost less than metered AI?",
+      "a": "Looking solely at the AI add-on fee for an 8-agent team ($232/mo), break-even occurs at 235 Intercom Fin outcomes ($0.99), 273 Re:amaze extra resolutions ($0.85), 310 Help Scout Envoy resolutions ($0.75), or 595 Front conversations at the $0.39 floor. Remember that Freddy Copilot is an agent-assist tool, not an autonomous resolution engine, so compare labor impact alongside software spend."
+    },
+    {
+      "q": "Should teams avoid paying per-resolution AI fees altogether?",
+      "a": "Not necessarily. If automated resolutions genuinely close repetitive requests accurately and prevent extra hiring, $0.39 to $0.99 per resolved ticket can yield strong net savings. The real mistake is enabling uncapped automation without verifying billable event exclusions, reopen credits, or monthly spending ceilings."
+    },
+    {
+      "q": "Can we cap monthly AI spend during unexpected seasonal spikes?",
+      "a": "Only if the vendor contract and product controls support hard spending caps and automatic fallback to human queues. Before signing, ask for written confirmation of threshold alerts (e.g., 75% and 90% of budget) and verify what happens to incoming customers the moment a monthly cap is reached."
+    },
+    {
+      "q": "Are these published AI prices inclusive of taxes, SMS, voice, or custom contracts?",
+      "a": "No. Every figure in this guide is a USD internal budgeting estimate derived from official published rates checked on 2026-12-20. Taxes, SMS, telephony/voice minutes, messaging channel fees, onboarding, and negotiated enterprise terms are excluded; written vendor quotes govern final invoices."
+    }
+  ],
+  "sources": [
+    { "label": "Intercom Pricing (Essential/Helpdesk & Fin AI $0.99/outcome)", "url": "https://www.intercom.com/pricing" },
+    { "label": "Help Scout Pricing (Standard & Envoy AI $0.75/resolution)", "url": "https://www.helpscout.com/pricing/" },
+    { "label": "Re:amaze Pricing (Basic & $0.85/extra AI resolution)", "url": "https://www.reamaze.com/pricing" },
+    { "label": "Front Pricing (Starter & AI Agent from $0.39/conv)", "url": "https://front.com/pricing" },
+    { "label": "Freshdesk Pricing (Growth & Freddy Copilot +$29/agent/mo)", "url": "https://www.freshworks.com/freshdesk/pricing/" },
+    { "label": "Olark Pricing (Live Chat, no AI baseline)", "url": "https://www.olark.com/pricing" },
+    { "label": "LiveAgent Pricing (Small baseline)", "url": "https://www.liveagent.com/pricing/" },
+    { "label": "Crisp Pricing (Flat workspace tiers)", "url": "https://crisp.chat/en/pricing/" },
+    { "label": "Gorgias Pricing (Ticket-volume tiers)", "url": "https://www.gorgias.com/pricing" },
+    { "label": "Chatwoot Pricing (Startups Cloud & Self-Hosted OSS)", "url": "https://www.chatwoot.com/pricing" },
+    { "label": "Plain Pricing (Foundation)", "url": "https://www.plain.com/pricing" }
+  ]
+}

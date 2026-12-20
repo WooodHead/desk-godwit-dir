@@ -1,0 +1,91 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "desk-godwit-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-01-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": {
+    "directory": "./dist/client",
+    "binding": "ASSETS",
+    "not_found_handling": "none",
+    "run_worker_first": true
+  },
+  "vars": {
+    "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+    "SITE_STAGE": "local",
+    "INDEXNOW_KEY": "f668d4bceb19e3a7e46fe50d380a1468"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "desk-godwit-dir-db-dev",
+      "database_id": "c88448c7-5c7f-42e7-94aa-1a7aebd42bcd"
+    }
+  ],
+  "services": [
+    {
+      "binding": "WINDSEED_AUTH",
+      "service": "windseed-app-dev"
+    }
+  ],
+  "env": {
+    "dev": {
+      "name": "desk-godwit-dir-dev",
+      "vars": {
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "SITE_STAGE": "dev",
+        "INDEXNOW_KEY": "f668d4bceb19e3a7e46fe50d380a1468"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "desk-godwit-dir-db-dev",
+          "database_id": "c88448c7-5c7f-42e7-94aa-1a7aebd42bcd"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "deskgodwit-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ]
+    },
+    "prod": {
+      "name": "desk-godwit-dir",
+      "vars": {
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "SITE_STAGE": "prod",
+        "INDEXNOW_KEY": "f668d4bceb19e3a7e46fe50d380a1468"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "desk-godwit-dir-db",
+          "database_id": "2323a29f-4e8b-40ba-bf79-4f0286c01e60"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ],
+      "routes": [
+        {
+          "pattern": "deskgodwit.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "triggers": {
+        "crons": ["41 5 * * *"]
+      }
+    }
+  }
+}

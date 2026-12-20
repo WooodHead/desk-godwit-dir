@@ -1,0 +1,1587 @@
+[
+  {
+    "slug": "canny",
+    "name": "Canny",
+    "category": "Self-service & KB",
+    "websiteUrl": "https://canny.io/",
+    "sourceUrl": "https://canny.io/",
+    "officialTitle": "Canny: AI Customer Feedback Management Software and Tools",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://canny.io/pricing",
+    "verifiedPrice": {
+      "plan": "Starter (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://canny.io/pricing",
+      "kind": "flat-monthly",
+      "amount": 79,
+      "tiers": [],
+      "unitNote": "flat / mo (annual)"
+    }
+  },
+  {
+    "slug": "chatwoot",
+    "name": "Chatwoot",
+    "category": "Open source",
+    "websiteUrl": "https://www.chatwoot.com/",
+    "sourceUrl": "https://github.com/chatwoot/chatwoot",
+    "officialTitle": "Chatwoot: AI-Powered, Open-Source Customer Support Platform",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.chatwoot.com/pricing",
+    "repoUrl": "https://github.com/chatwoot/chatwoot",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Startups Cloud (or Free OSS)",
+      "annualBilling": false,
+      "sourceUrl": "https://www.chatwoot.com/pricing",
+      "kind": "per-seat",
+      "amount": 19,
+      "tiers": [],
+      "unitNote": "agent / mo ($0 self-hosted)"
+    }
+  },
+  {
+    "slug": "crisp",
+    "name": "Crisp",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://crisp.chat/en/",
+    "sourceUrl": "https://crisp.chat/en/",
+    "officialTitle": "The AI Customer Support Platform for Every Business - Crisp",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://crisp.chat/en/pricing/",
+    "verifiedPrice": {
+      "plan": "Free / Mini / Essentials / Plus",
+      "annualBilling": false,
+      "sourceUrl": "https://crisp.chat/en/pricing/",
+      "kind": "workspace-tier",
+      "amount": 0,
+      "tiers": [
+        {
+          "maxAgents": 2,
+          "monthly": 0
+        },
+        {
+          "maxAgents": 4,
+          "monthly": 45
+        },
+        {
+          "maxAgents": 10,
+          "monthly": 95
+        },
+        {
+          "maxAgents": 25,
+          "monthly": 295
+        }
+      ],
+      "unitNote": "flat workspace tier"
+    }
+  },
+  {
+    "slug": "dragapp",
+    "name": "Drag",
+    "category": "Shared inbox",
+    "websiteUrl": "https://www.dragapp.com/",
+    "sourceUrl": "https://www.dragapp.com/",
+    "officialTitle": "Shared Inbox for Gmail Teams and AI Agents | Drag",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.dragapp.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Starter (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.dragapp.com/pricing/",
+      "kind": "per-seat",
+      "amount": 12,
+      "tiers": [],
+      "unitNote": "user / mo (annual)"
+    }
+  },
+  {
+    "slug": "frappe-helpdesk",
+    "name": "Frappe Helpdesk",
+    "category": "Open source",
+    "websiteUrl": "https://frappe.io/helpdesk",
+    "sourceUrl": "https://github.com/frappe/helpdesk",
+    "officialTitle": "Open Source Support Ticketing System | Frappe Helpdesk",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/frappe/helpdesk",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open Source (Self-hosted)",
+      "annualBilling": true,
+      "sourceUrl": "https://frappe.io/helpdesk",
+      "kind": "free-oss",
+      "amount": 0,
+      "tiers": [],
+      "unitNote": "free license"
+    },
+    "pricingUrl": "https://frappe.io/helpdesk"
+  },
+  {
+    "slug": "freescout",
+    "name": "FreeScout",
+    "category": "Open source",
+    "websiteUrl": "https://freescout.net/",
+    "sourceUrl": "https://github.com/freescout-help-desk/freescout",
+    "officialTitle": "Best open source help desk: Zendesk & Help Scout alternative",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/freescout-help-desk/freescout",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open Source (Self-hosted)",
+      "annualBilling": true,
+      "sourceUrl": "https://freescout.net/",
+      "kind": "free-oss",
+      "amount": 0,
+      "tiers": [],
+      "unitNote": "free license"
+    },
+    "pricingUrl": "https://freescout.net/"
+  },
+  {
+    "slug": "freshdesk",
+    "name": "Freshdesk",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.freshworks.com/freshdesk/",
+    "sourceUrl": "https://www.freshworks.com/freshdesk/",
+    "officialTitle": "AI-Powered Customer Service Software | Freshdesk | Freshworks",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.freshworks.com/freshdesk/pricing/",
+    "verifiedPrice": {
+      "plan": "Growth (annual) + Freddy Copilot opt.",
+      "annualBilling": true,
+      "sourceUrl": "https://www.freshworks.com/freshdesk/pricing/",
+      "kind": "per-seat",
+      "amount": 19,
+      "aiCopilotPerAgent": 29,
+      "tiers": [],
+      "unitNote": "$19/agent (+$29/agent Copilot opt.)"
+    }
+  },
+  {
+    "slug": "front",
+    "name": "Front",
+    "category": "Shared inbox",
+    "websiteUrl": "https://front.com/",
+    "sourceUrl": "https://front.com/",
+    "officialTitle": "Front | Customer service platform, powered by AI",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://front.com/pricing",
+    "verifiedPrice": {
+      "plan": "Starter / Pro / Ent + AI Agent",
+      "annualBilling": true,
+      "sourceUrl": "https://front.com/pricing",
+      "kind": "per-seat",
+      "amount": 25,
+      "aiPerRes": 0.39,
+      "tiers": [],
+      "unitNote": "$25/seat + $0.39/AI conversation"
+    }
+  },
+  {
+    "slug": "glpi",
+    "name": "GLPI",
+    "category": "Open source",
+    "websiteUrl": "https://glpi-project.org/",
+    "sourceUrl": "https://github.com/glpi-project/glpi",
+    "officialTitle": "Smart IT Service Management, Helpdesk &amp; Asset Tracking | GLPI",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/glpi-project/glpi",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open Source (Self-hosted)",
+      "annualBilling": true,
+      "sourceUrl": "https://glpi-project.org/",
+      "kind": "free-oss",
+      "amount": 0,
+      "tiers": [],
+      "unitNote": "free license"
+    },
+    "pricingUrl": "https://glpi-project.org/"
+  },
+  {
+    "slug": "gorgias",
+    "name": "Gorgias",
+    "category": "Ecommerce support",
+    "websiteUrl": "https://www.gorgias.com/",
+    "sourceUrl": "https://www.gorgias.com/",
+    "officialTitle": "The Conversational AI platform for Ecommerce | Gorgias",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.gorgias.com/pricing",
+    "verifiedPrice": {
+      "plan": "Starter / Basic / Pro / Advanced (tickets)",
+      "annualBilling": false,
+      "sourceUrl": "https://www.gorgias.com/pricing",
+      "kind": "ticket-tier",
+      "amount": 40,
+      "tiers": [
+        {
+          "maxTickets": 50,
+          "monthly": 40
+        },
+        {
+          "maxTickets": 300,
+          "monthly": 90
+        },
+        {
+          "maxTickets": 2000,
+          "monthly": 550
+        },
+        {
+          "maxTickets": 5000,
+          "monthly": 1430
+        }
+      ],
+      "unitNote": "unlimited agents · ticket-volume tier"
+    }
+  },
+  {
+    "slug": "groovehq",
+    "name": "Groove",
+    "category": "Shared inbox",
+    "websiteUrl": "https://www.groovehq.com/",
+    "sourceUrl": "https://www.groovehq.com/",
+    "officialTitle": "Helply: the AI-native helpdesk that does the work",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.groovehq.com/pricing",
+    "verifiedPrice": {
+      "plan": "Starter / Plus / Team / Pro",
+      "annualBilling": false,
+      "sourceUrl": "https://www.groovehq.com/pricing",
+      "kind": "flat-monthly",
+      "amount": 99,
+      "tiers": [],
+      "unitNote": "workspace / mo ($99–$999)"
+    }
+  },
+  {
+    "slug": "happyfox",
+    "name": "HappyFox",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.happyfox.com/",
+    "sourceUrl": "https://www.happyfox.com/",
+    "officialTitle": "AI Help Desk Software for Customer Support | HappyFox",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.happyfox.com/help-desk-price/",
+    "verifiedPrice": {
+      "plan": "Basic (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.happyfox.com/help-desk-price/",
+      "kind": "per-seat",
+      "amount": 24,
+      "tiers": [],
+      "unitNote": "agent / mo (annual)"
+    }
+  },
+  {
+    "slug": "helpscout",
+    "name": "Help Scout",
+    "category": "Shared inbox",
+    "websiteUrl": "https://www.helpscout.com/",
+    "sourceUrl": "https://www.helpscout.com/",
+    "officialTitle": "Help Scout: The AI-driven support platform for customer-first brands",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.helpscout.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Standard (annual) + Envoy AI",
+      "annualBilling": true,
+      "sourceUrl": "https://www.helpscout.com/pricing/",
+      "kind": "per-seat",
+      "amount": 25,
+      "aiPerRes": 0.75,
+      "tiers": [],
+      "unitNote": "$25/user + $0.75/Envoy AI resolution"
+    }
+  },
+  {
+    "slug": "helpspace",
+    "name": "HelpSpace",
+    "category": "Shared inbox",
+    "websiteUrl": "https://helpspace.com/",
+    "sourceUrl": "https://helpspace.com/",
+    "officialTitle": "Modern Help Desk Solution (Customer Service Software) - HelpSpace",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://helpspace.com/pricing",
+    "verifiedPrice": {
+      "plan": "Starter (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://helpspace.com/pricing",
+      "kind": "per-seat",
+      "amount": 12,
+      "tiers": [],
+      "unitNote": "user / mo (annual)"
+    }
+  },
+  {
+    "slug": "intercom",
+    "name": "Intercom",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.intercom.com/",
+    "sourceUrl": "https://www.intercom.com/",
+    "officialTitle": "Intercom",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.intercom.com/pricing",
+    "verifiedPrice": {
+      "plan": "Essential / Advanced / Expert + Fin AI",
+      "annualBilling": true,
+      "sourceUrl": "https://www.intercom.com/pricing",
+      "kind": "per-seat",
+      "amount": 29,
+      "aiPerRes": 0.99,
+      "tiers": [],
+      "unitNote": "$29/seat + $0.99/Fin AI outcome"
+    }
+  },
+  {
+    "slug": "jivochat",
+    "name": "JivoChat",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.jivochat.com/",
+    "sourceUrl": "https://www.jivochat.com/",
+    "officialTitle": "Live Chat Software for Websites | JivoChat",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.jivochat.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Professional (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.jivochat.com/pricing/",
+      "kind": "per-seat",
+      "amount": 28,
+      "tiers": [],
+      "unitNote": "agent / mo (annual)"
+    }
+  },
+  {
+    "slug": "liveagent",
+    "name": "LiveAgent",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.liveagent.com/",
+    "sourceUrl": "https://www.liveagent.com/",
+    "officialTitle": "LiveAgent: Help Desk Software with AI Agents and Live Chat",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.liveagent.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Small (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.liveagent.com/pricing/",
+      "kind": "per-seat",
+      "amount": 15,
+      "tiers": [],
+      "unitNote": "agent / mo (annual)"
+    }
+  },
+  {
+    "slug": "livechat",
+    "name": "LiveChat",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.livechat.com/",
+    "sourceUrl": "https://www.livechat.com/",
+    "officialTitle": "Live Chat Software with AI by Text | LiveChat.com",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.livechat.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Starter (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.livechat.com/pricing/",
+      "kind": "per-seat",
+      "amount": 19,
+      "tiers": [],
+      "unitNote": "user / mo (annual)"
+    }
+  },
+  {
+    "slug": "missive",
+    "name": "Missive",
+    "category": "Shared inbox",
+    "websiteUrl": "https://missiveapp.com/",
+    "sourceUrl": "https://missiveapp.com/",
+    "officialTitle": "Missive · Inbox collaboration for teams that run on email",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://missiveapp.com/pricing",
+    "verifiedPrice": {
+      "plan": "Starter (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://missiveapp.com/pricing",
+      "kind": "per-seat",
+      "amount": 14,
+      "tiers": [],
+      "unitNote": "user / mo (annual)"
+    }
+  },
+  {
+    "slug": "mojo-helpdesk",
+    "name": "Mojo Helpdesk",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.mojohelpdesk.com/",
+    "sourceUrl": "https://www.mojohelpdesk.com/",
+    "officialTitle": "Help Desk Software for IT and Support Teams | Mojo Helpdesk",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.mojohelpdesk.com/pricing",
+    "verifiedPrice": {
+      "plan": "Team (up to 25 agents)",
+      "annualBilling": false,
+      "sourceUrl": "https://www.mojohelpdesk.com/pricing",
+      "kind": "per-seat",
+      "amount": 14,
+      "tiers": [],
+      "unitNote": "agent / mo"
+    }
+  },
+  {
+    "slug": "olark",
+    "name": "Olark",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.olark.com/",
+    "sourceUrl": "https://www.olark.com/",
+    "officialTitle": "Olark — More than a chatbot. An AI agent that works your marketing funnel 24/7",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.olark.com/pricing",
+    "verifiedPrice": {
+      "plan": "Live Chat (no AI)",
+      "annualBilling": false,
+      "sourceUrl": "https://www.olark.com/pricing",
+      "kind": "per-seat",
+      "amount": 29,
+      "tiers": [],
+      "unitNote": "agent / mo"
+    }
+  },
+  {
+    "slug": "osticket",
+    "name": "osTicket",
+    "category": "Open source",
+    "websiteUrl": "https://osticket.com/",
+    "sourceUrl": "https://github.com/osTicket/osTicket",
+    "officialTitle": "osTicket | Support Ticketing System",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/osTicket/osTicket",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open Source (Self-hosted)",
+      "annualBilling": true,
+      "sourceUrl": "https://osticket.com/",
+      "kind": "free-oss",
+      "amount": 0,
+      "tiers": [],
+      "unitNote": "free license"
+    },
+    "pricingUrl": "https://osticket.com/"
+  },
+  {
+    "slug": "otobo",
+    "name": "OTOBO",
+    "category": "Open source",
+    "websiteUrl": "https://otobo.de/",
+    "sourceUrl": "https://github.com/RotherOSS/otobo",
+    "officialTitle": "OTOBO | Open Source Service Management",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/RotherOSS/otobo",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open Source (Self-hosted)",
+      "annualBilling": true,
+      "sourceUrl": "https://otobo.de/",
+      "kind": "free-oss",
+      "amount": 0,
+      "tiers": [],
+      "unitNote": "free license"
+    },
+    "pricingUrl": "https://otobo.de/"
+  },
+  {
+    "slug": "plain",
+    "name": "Plain",
+    "category": "B2B developer support",
+    "websiteUrl": "https://www.plain.com/",
+    "sourceUrl": "https://www.plain.com/",
+    "officialTitle": "Plain — Support infrastructure for humans &amp; agents",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.plain.com/pricing",
+    "verifiedPrice": {
+      "plan": "Foundation (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.plain.com/pricing",
+      "kind": "per-seat",
+      "amount": 45,
+      "tiers": [],
+      "unitNote": "user / mo (annual)"
+    }
+  },
+  {
+    "slug": "reamaze",
+    "name": "Re:amaze",
+    "category": "Ecommerce support",
+    "websiteUrl": "https://www.reamaze.com/",
+    "sourceUrl": "https://www.reamaze.com/",
+    "officialTitle": "Re:amaze - AI-Powered Customer Service and AI Agent Platform Designed for eCommerce and Online Businesses",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.reamaze.com/pricing",
+    "verifiedPrice": {
+      "plan": "Basic (annual) + AI extra res.",
+      "annualBilling": true,
+      "sourceUrl": "https://www.reamaze.com/pricing",
+      "kind": "per-seat",
+      "amount": 26,
+      "aiPerRes": 0.85,
+      "tiers": [],
+      "unitNote": "$26/user + $0.85/extra AI res."
+    }
+  },
+  {
+    "slug": "sleekplan",
+    "name": "Sleekplan",
+    "category": "Self-service & KB",
+    "websiteUrl": "https://sleekplan.com/",
+    "sourceUrl": "https://sleekplan.com/",
+    "officialTitle": "AI-Powered Customer Feedback Platform | Sleekplan",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://sleekplan.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Starter (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://sleekplan.com/pricing/",
+      "kind": "flat-monthly",
+      "amount": 13,
+      "tiers": [],
+      "unitNote": "flat / mo (annual)"
+    }
+  },
+  {
+    "slug": "smartsupp",
+    "name": "Smartsupp",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.smartsupp.com/",
+    "sourceUrl": "https://www.smartsupp.com/",
+    "officialTitle": "Smartsupp | Increase sales with Live chat, Chatbot and AI tools",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.smartsupp.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Solo (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.smartsupp.com/pricing/",
+      "kind": "flat-monthly",
+      "amount": 17,
+      "tiers": [],
+      "unitNote": "flat / mo (annual)"
+    }
+  },
+  {
+    "slug": "supportbee",
+    "name": "SupportBee",
+    "category": "Shared inbox",
+    "websiteUrl": "https://supportbee.com/",
+    "sourceUrl": "https://supportbee.com/",
+    "officialTitle": "Email Ticketing System for Customer Service | SupportBee",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://supportbee.com/pricing",
+    "verifiedPrice": {
+      "plan": "Startup (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://supportbee.com/pricing",
+      "kind": "per-seat",
+      "amount": 17,
+      "tiers": [],
+      "unitNote": "seat / mo (annual)"
+    }
+  },
+  {
+    "slug": "tidio",
+    "name": "Tidio",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.tidio.com/",
+    "sourceUrl": "https://www.tidio.com/",
+    "officialTitle": "AI Customer Service That Turns Chats Into Revenue | Tidio",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.tidio.com/pricing/",
+    "verifiedPrice": {
+      "plan": "Starter (annual)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.tidio.com/pricing/",
+      "kind": "flat-monthly",
+      "amount": 33,
+      "tiers": [],
+      "unitNote": "flat / mo (annual)"
+    }
+  },
+  {
+    "slug": "znuny",
+    "name": "Znuny",
+    "category": "Open source",
+    "websiteUrl": "https://www.znuny.org/",
+    "sourceUrl": "https://github.com/znuny/Znuny",
+    "officialTitle": "Znuny - Open Source Service Desk",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/znuny/Znuny",
+    "openSource": true,
+    "verifiedPrice": {
+      "plan": "Open Source (Self-hosted)",
+      "annualBilling": true,
+      "sourceUrl": "https://www.znuny.org/",
+      "kind": "free-oss",
+      "amount": 0,
+      "tiers": [],
+      "unitNote": "free license"
+    },
+    "pricingUrl": "https://www.znuny.org/"
+  },
+  {
+    "slug": "aircall",
+    "name": "Aircall",
+    "category": "Omnichannel",
+    "websiteUrl": "https://aircall.io/",
+    "sourceUrl": "https://aircall.io/",
+    "officialTitle": "AI-Powered Customer Communications Platform for SMBs &amp; Enterprise | Aircall",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://aircall.io/pricing/"
+  },
+  {
+    "slug": "aisera",
+    "name": "Aisera",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://aisera.com/",
+    "sourceUrl": "https://aisera.com/",
+    "officialTitle": "Aisera | Automation Anywhere",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "amazon-connect",
+    "name": "Amazon Connect",
+    "category": "Omnichannel",
+    "websiteUrl": "https://aws.amazon.com/connect/",
+    "sourceUrl": "https://aws.amazon.com/connect/",
+    "officialTitle": "Amazon Connect Customer - AWS",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://aws.amazon.com/connect/pricing/"
+  },
+  {
+    "slug": "atlas-support",
+    "name": "Atlas Support",
+    "category": "B2B developer support",
+    "websiteUrl": "https://atlas.so/",
+    "sourceUrl": "https://atlas.so/",
+    "officialTitle": "Atlas — The Customer Support Platform for Growing Teams",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://atlas.so/pricing"
+  },
+  {
+    "slug": "bitrix24-helpdesk",
+    "name": "Bitrix24 Contact Center",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.bitrix24.com/",
+    "sourceUrl": "https://www.bitrix24.com/",
+    "officialTitle": "Bitrix24 - Free online workspace for your business: CRM, tasks, online meetings, and more.",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.bitrix24.com/prices/"
+  },
+  {
+    "slug": "bolddesk",
+    "name": "BoldDesk",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.bolddesk.com/",
+    "sourceUrl": "https://www.bolddesk.com/",
+    "officialTitle": "Autonomous AI Customer Service Software | BoldDesk",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.bolddesk.com/pricing"
+  },
+  {
+    "slug": "kayako-classic",
+    "name": "Cayzu",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.cayzu.com/",
+    "sourceUrl": "https://www.cayzu.com/",
+    "officialTitle": "Help Desk Software That&#39;s Easy to Use | Cayzu",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.cayzu.com/pricing/"
+  },
+  {
+    "slug": "channelreply",
+    "name": "ChannelReply",
+    "category": "Ecommerce support",
+    "websiteUrl": "https://www.channelreply.com/",
+    "sourceUrl": "https://www.channelreply.com/",
+    "officialTitle": "ChannelReply: Truly Connected Customer Service",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.channelreply.com/pricing"
+  },
+  {
+    "slug": "chaport",
+    "name": "Chaport",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.chaport.com/",
+    "sourceUrl": "https://www.chaport.com/",
+    "officialTitle": "Chaport: #1 Customer Messaging Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.chaport.com/pricing"
+  },
+  {
+    "slug": "chatbase",
+    "name": "Chatbase",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.chatbase.co/",
+    "sourceUrl": "https://www.chatbase.co/",
+    "officialTitle": "Customer-facing AI Agent for Support and Sales | Chatbase",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.chatbase.co/pricing"
+  },
+  {
+    "slug": "clickup-support",
+    "name": "ClickUp Customer Service",
+    "category": "Shared inbox",
+    "websiteUrl": "https://clickup.com/teams/customer-service",
+    "sourceUrl": "https://clickup.com/teams/customer-service",
+    "officialTitle": "ClickUp™ Customer Service Project Management Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://clickup.com/pricing"
+  },
+  {
+    "slug": "cloudtalk",
+    "name": "CloudTalk",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.cloudtalk.io/",
+    "sourceUrl": "https://www.cloudtalk.io/",
+    "officialTitle": "CloudTalk - AI Call Center Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.cloudtalk.io/pricing/"
+  },
+  {
+    "slug": "comm100",
+    "name": "Comm100",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.comm100.com/",
+    "sourceUrl": "https://www.comm100.com/",
+    "officialTitle": "AI-Powered Omnichannel Customer Service Platform | Comm100",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.comm100.com/livechat/pricing/"
+  },
+  {
+    "slug": "connectwise-psa",
+    "name": "ConnectWise PSA",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.connectwise.com/platform/business-management/psa",
+    "sourceUrl": "https://www.connectwise.com/platform/business-management/psa",
+    "officialTitle": "MSP PSA Software | ConnectWise",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "autotask",
+    "name": "Datto Autotask",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.datto.com/products/autotask-psa/",
+    "sourceUrl": "https://www.datto.com/products/autotask-psa/",
+    "officialTitle": "Autotask PSA Software for IT Professionals | Professional Services Automation",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "decagon",
+    "name": "Decagon",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://decagon.ai/",
+    "sourceUrl": "https://decagon.ai/",
+    "officialTitle": "Decagon | The AI concierge for every customer",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "deskpro",
+    "name": "Deskpro",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.deskpro.com/",
+    "sourceUrl": "https://www.deskpro.com/",
+    "officialTitle": "The Human Help Desk for Smarter Ticketing | Deskpro",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.deskpro.com/pricing/"
+  },
+  {
+    "slug": "dixa",
+    "name": "Dixa",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.dixa.com/",
+    "sourceUrl": "https://www.dixa.com/",
+    "officialTitle": "Agentic Customer Service Platform for Ecommerce Brands | Dixa",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.dixa.com/pricing/"
+  },
+  {
+    "slug": "docsbot",
+    "name": "DocsBot AI",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://docsbot.ai/",
+    "sourceUrl": "https://docsbot.ai/",
+    "officialTitle": "AI Agent Platform &amp; Custom AI Chatbots | DocsBot",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://docsbot.ai/pricing"
+  },
+  {
+    "slug": "document360",
+    "name": "Document360",
+    "category": "Self-service & KB",
+    "websiteUrl": "https://document360.com/",
+    "sourceUrl": "https://document360.com/",
+    "officialTitle": "AI Knowledge Base &amp; Documentation Software | Document360",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://document360.com/pricing/"
+  },
+  {
+    "slug": "drift",
+    "name": "Drift",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.salesloft.com/platform/drift",
+    "sourceUrl": "https://www.salesloft.com/platform/drift",
+    "officialTitle": "AI Chat Agent for B2B Sales | Salesloft",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "easy-vista",
+    "name": "EasyVista",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.easyvista.com/",
+    "sourceUrl": "https://www.easyvista.com/",
+    "officialTitle": "The AI-Powered ITSM Platform",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "gladly-hero",
+    "name": "Edesk",
+    "category": "Ecommerce support",
+    "websiteUrl": "https://www.edesk.com/",
+    "sourceUrl": "https://www.edesk.com/",
+    "officialTitle": "AI-Powered eCommerce Help Desk for Online Sellers | eDesk",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.edesk.com/pricing/"
+  },
+  {
+    "slug": "elevio",
+    "name": "Elevio",
+    "category": "Self-service & KB",
+    "websiteUrl": "https://elev.io/",
+    "sourceUrl": "https://elev.io/",
+    "officialTitle": "More Customers, Less Support. Reduce Customer Effort with Elevio - Elevio",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "emplifi",
+    "name": "Emplifi Service",
+    "category": "Omnichannel",
+    "websiteUrl": "https://emplifi.io/",
+    "sourceUrl": "https://emplifi.io/",
+    "officialTitle": "Emplifi | AI-Powered Social Media Management &amp; Marketing Platform",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "enchant",
+    "name": "Enchant",
+    "category": "Shared inbox",
+    "websiteUrl": "https://www.enchant.com/",
+    "sourceUrl": "https://www.enchant.com/",
+    "officialTitle": "Customer Service Software | Enchant",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.enchant.com/pricing"
+  },
+  {
+    "slug": "erxes",
+    "name": "erxes",
+    "category": "Open source",
+    "websiteUrl": "https://erxes.io/",
+    "sourceUrl": "https://github.com/erxes/erxes",
+    "officialTitle": "erxes: the operating system for modern business",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://erxes.io/pricing",
+    "repoUrl": "https://github.com/erxes/erxes",
+    "openSource": true
+  },
+  {
+    "slug": "helpscout-beacon",
+    "name": "Featurebase",
+    "category": "B2B developer support",
+    "websiteUrl": "https://www.featurebase.app/",
+    "sourceUrl": "https://www.featurebase.app/",
+    "officialTitle": "Featurebase – AI support platform that improves your product",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.featurebase.app/pricing"
+  },
+  {
+    "slug": "foqal",
+    "name": "Foqal",
+    "category": "B2B developer support",
+    "websiteUrl": "https://www.foqal.io/",
+    "sourceUrl": "https://www.foqal.io/",
+    "officialTitle": "Run Operations. Not Just Requests. - Foqal",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.foqal.io/pricing"
+  },
+  {
+    "slug": "freshchat",
+    "name": "Freshchat",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.freshworks.com/live-chat-software/",
+    "sourceUrl": "https://www.freshworks.com/live-chat-software/",
+    "officialTitle": "Freshchat: Customer Messaging, Live Chat &amp; Chatbots | Freshworks",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.freshworks.com/live-chat-software/pricing/"
+  },
+  {
+    "slug": "freshservice",
+    "name": "Freshservice",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.freshworks.com/freshservice/",
+    "sourceUrl": "https://www.freshworks.com/freshservice/",
+    "officialTitle": "AI-Powered ITSM Platform | Simple, Scalable IT Service for Every Business",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.freshworks.com/freshservice/pricing/"
+  },
+  {
+    "slug": "genesys-cloud",
+    "name": "Genesys Cloud CX",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.genesys.com/",
+    "sourceUrl": "https://www.genesys.com/",
+    "officialTitle": "Genesys Cloud CX: Agentic AI CX Platform for the Enterprise",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "gladly",
+    "name": "Gladly",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.gladly.ai/",
+    "sourceUrl": "https://www.gladly.ai/",
+    "officialTitle": "Agentic commerce platform for retail and ecommerce brands | Gladly",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "haloitsm",
+    "name": "HaloITSM",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://haloitsm.com/",
+    "sourceUrl": "https://haloitsm.com/",
+    "officialTitle": "AI-Powered ITSM Software | ITIL-aligned Service Desk Software - HaloITSM",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://haloitsm.com/pricing/"
+  },
+  {
+    "slug": "tido-ecom",
+    "name": "HelpFlow",
+    "category": "Ecommerce support",
+    "websiteUrl": "https://helpflow.com/",
+    "sourceUrl": "https://helpflow.com/",
+    "officialTitle": "HelpFlow — Customer Support Operations for Ecommerce Brands",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "helpjuice",
+    "name": "Helpjuice",
+    "category": "Self-service & KB",
+    "websiteUrl": "https://helpjuice.com/",
+    "sourceUrl": "https://helpjuice.com/",
+    "officialTitle": "Knowledge Base Software – Helpjuice",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://helpjuice.com/pricing"
+  },
+  {
+    "slug": "helpmonks",
+    "name": "Helpmonks",
+    "category": "Shared inbox",
+    "websiteUrl": "https://helpmonks.com/",
+    "sourceUrl": "https://helpmonks.com/",
+    "officialTitle": "Shared Inbox Software Without Per-User Pricing | Helpmonks",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://helpmonks.com/pricing/"
+  },
+  {
+    "slug": "helprace",
+    "name": "Helprace",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://helprace.com/",
+    "sourceUrl": "https://helprace.com/",
+    "officialTitle": "Customer Service | Help Desk Software for Customer Support | Helprace",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://helprace.com/pricing"
+  },
+  {
+    "slug": "helpshift",
+    "name": "Helpshift",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.helpshift.com/",
+    "sourceUrl": "https://www.helpshift.com/",
+    "officialTitle": "AI-Native Player Engagement Platform For Gaming | Helpshift",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "helpspot",
+    "name": "HelpSpot",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.helpspot.com/",
+    "sourceUrl": "https://www.helpspot.com/",
+    "officialTitle": "HelpSpot | Cloud and Self-Hosted Help Desk Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.helpspot.com/pricing"
+  },
+  {
+    "slug": "hesk",
+    "name": "HESK",
+    "category": "Open source",
+    "websiteUrl": "https://www.hesk.com/",
+    "sourceUrl": "https://www.hesk.com/",
+    "officialTitle": "Help Desk Software Hesk - a free PHP help desk",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "hubspot-service-hub",
+    "name": "HubSpot Service Hub",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.hubspot.com/products/service",
+    "sourceUrl": "https://www.hubspot.com/products/service",
+    "officialTitle": "AI-Powered Customer Service Platform for Growing Teams",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.hubspot.com/pricing/service"
+  },
+  {
+    "slug": "invgate-service-desk",
+    "name": "InvGate Service Desk",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://invgate.com/service-desk",
+    "sourceUrl": "https://invgate.com/service-desk",
+    "officialTitle": "The Service Management platform with built-in intelligence",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "itop",
+    "name": "iTop",
+    "category": "Open source",
+    "websiteUrl": "https://www.combodo.com/itop-193",
+    "sourceUrl": "https://github.com/Combodo/iTop",
+    "officialTitle": "iTop : The ITSM and CMDB open source solution",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/Combodo/iTop",
+    "openSource": true
+  },
+  {
+    "slug": "cherwell",
+    "name": "Ivanti Neurons ITSM",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.ivanti.com/products/ivanti-neurons-for-itsm",
+    "sourceUrl": "https://www.ivanti.com/products/ivanti-neurons-for-itsm",
+    "officialTitle": "Modern IT Service Management Software | Ivanti",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "jira-service-management",
+    "name": "Jira Service Management",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.atlassian.com/software/jira/service-management",
+    "sourceUrl": "https://www.atlassian.com/software/jira/service-management",
+    "officialTitle": "Revolutionize IT Support with Jira Service Management | Atlassian",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.atlassian.com/software/jira/service-management/pricing"
+  },
+  {
+    "slug": "jitbit",
+    "name": "Jitbit Helpdesk",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.jitbit.com/helpdesk/",
+    "sourceUrl": "https://www.jitbit.com/helpdesk/",
+    "officialTitle": "Help Desk Software &amp; Ticketing System &#x2014; Jitbit",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.jitbit.com/helpdesk/prices/"
+  },
+  {
+    "slug": "kayako",
+    "name": "Kayako",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://kayako.com/",
+    "sourceUrl": "https://kayako.com/",
+    "officialTitle": "AI Help Desk and Customer Support Platform | Kayako",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://kayako.com/pricing/"
+  },
+  {
+    "slug": "khoros",
+    "name": "Khoros Service",
+    "category": "Omnichannel",
+    "websiteUrl": "https://khoros.com/",
+    "sourceUrl": "https://khoros.com/",
+    "officialTitle": "Khoros | AI-Native Community &amp; Social Media Platform",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "knowledgeowl",
+    "name": "KnowledgeOwl",
+    "category": "Self-service & KB",
+    "websiteUrl": "https://www.knowledgeowl.com/",
+    "sourceUrl": "https://www.knowledgeowl.com/",
+    "officialTitle": "Knowledge Base Software You Can Rely On | KnowledgeOwl",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.knowledgeowl.com/pricing"
+  },
+  {
+    "slug": "kore-ai",
+    "name": "Kore.ai",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://kore.ai/",
+    "sourceUrl": "https://kore.ai/",
+    "officialTitle": "Enterprise Agentic AI Platform | Kore.ai",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "kustomer",
+    "name": "Kustomer",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.kustomer.com/",
+    "sourceUrl": "https://www.kustomer.com/",
+    "officialTitle": "AI Customer Service Platform &amp; CRM | Kustomer",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.kustomer.com/pricing/"
+  },
+  {
+    "slug": "landbot",
+    "name": "Landbot",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://landbot.io/",
+    "sourceUrl": "https://landbot.io/",
+    "officialTitle": "AI Agent &amp; Chatbot Builder for WhatsApp + Website | Landbot",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://landbot.io/pricing"
+  },
+  {
+    "slug": "liveperson",
+    "name": "LivePerson",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.liveperson.com/",
+    "sourceUrl": "https://www.liveperson.com/",
+    "officialTitle": "LivePerson",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "manageengine-servicedesk",
+    "name": "ManageEngine ServiceDesk Plus",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.manageengine.com/products/service-desk/",
+    "sourceUrl": "https://www.manageengine.com/products/service-desk/",
+    "officialTitle": "Zoho ManageEngine ServiceDesk Plus: AI-driven ITIL service desk",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "mantisbt",
+    "name": "MantisBT",
+    "category": "Open source",
+    "websiteUrl": "https://www.mantisbt.org/",
+    "sourceUrl": "https://github.com/mantisbt/mantisbt",
+    "officialTitle": "Mantis Bug Tracker",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/mantisbt/mantisbt",
+    "openSource": true
+  },
+  {
+    "slug": "matrix42",
+    "name": "Matrix42",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.matrix42.com/",
+    "sourceUrl": "https://www.matrix42.com/",
+    "officialTitle": "Matrix42 - The European Choice in Service Management - Homepage",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "mattermost-playbooks",
+    "name": "Mattermost",
+    "category": "Open source",
+    "websiteUrl": "https://mattermost.com/",
+    "sourceUrl": "https://github.com/mattermost/mattermost",
+    "officialTitle": "Sovereign agentic solutions for national security and critical infrastructure | Mattermost",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://mattermost.com/pricing/",
+    "repoUrl": "https://github.com/mattermost/mattermost",
+    "openSource": true
+  },
+  {
+    "slug": "monday-service",
+    "name": "monday service",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://monday.com/service",
+    "sourceUrl": "https://monday.com/service",
+    "officialTitle": "monday service | AI Service Management Platform",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://monday.com/pricing"
+  },
+  {
+    "slug": "myaskai",
+    "name": "My AskAI",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://myaskai.com/",
+    "sourceUrl": "https://myaskai.com/",
+    "officialTitle": "AI Customer Service Agent for Your Helpdesk | My AskAI",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://myaskai.com/pricing"
+  },
+  {
+    "slug": "nice-cxone",
+    "name": "NICE CXone",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.nice.com/products/cxone",
+    "sourceUrl": "https://www.nice.com/products/cxone",
+    "officialTitle": "Customer Experience AI Platform | NiCE CXone",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "ninjaone-ticketing",
+    "name": "NinjaOne Ticketing",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.ninjaone.com/ticketing/",
+    "sourceUrl": "https://www.ninjaone.com/ticketing/",
+    "officialTitle": "IT Helpdesk Software &amp; Ticketing System | NinjaOne",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "proprofs-helpdesk",
+    "name": "ProProfs Help Desk",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.proprofsdesk.com/",
+    "sourceUrl": "https://www.proprofsdesk.com/",
+    "officialTitle": "ProProfs Help Desk Software | AI-Powered Ticketing & Support",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.proprofsdesk.com/pricing/"
+  },
+  {
+    "slug": "redmine",
+    "name": "Redmine",
+    "category": "Open source",
+    "websiteUrl": "https://www.redmine.org/",
+    "sourceUrl": "https://github.com/redmine/redmine",
+    "officialTitle": "Overview - Redmine",
+    "checkedAt": "2026-12-20",
+    "repoUrl": "https://github.com/redmine/redmine",
+    "openSource": true
+  },
+  {
+    "slug": "replyco",
+    "name": "Replyco",
+    "category": "Ecommerce support",
+    "websiteUrl": "https://www.replyco.com/",
+    "sourceUrl": "https://www.replyco.com/",
+    "officialTitle": "E-Commerce Helpdesk Software &amp; Ticketing System",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.replyco.com/pricing"
+  },
+  {
+    "slug": "respond-io",
+    "name": "respond.io",
+    "category": "Omnichannel",
+    "websiteUrl": "https://respond.io/",
+    "sourceUrl": "https://respond.io/",
+    "officialTitle": "Respond.io | AI-Powered Customer Conversation Platform",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://respond.io/pricing"
+  },
+  {
+    "slug": "richpanel",
+    "name": "Richpanel",
+    "category": "Ecommerce support",
+    "websiteUrl": "https://www.richpanel.com/",
+    "sourceUrl": "https://www.richpanel.com/",
+    "officialTitle": "Richpanel — AI support + helpdesk for ecommerce",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.richpanel.com/pricing"
+  },
+  {
+    "slug": "rocketchat-omnichannel",
+    "name": "Rocket.Chat",
+    "category": "Open source",
+    "websiteUrl": "https://www.rocket.chat/",
+    "sourceUrl": "https://github.com/RocketChat/Rocket.Chat",
+    "officialTitle": "Rocket.Chat | Secure collaboration for defense and government",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.rocket.chat/pricing",
+    "repoUrl": "https://github.com/RocketChat/Rocket.Chat",
+    "openSource": true
+  },
+  {
+    "slug": "salesforce-service-cloud",
+    "name": "Salesforce Service Cloud",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.salesforce.com/service/",
+    "sourceUrl": "https://www.salesforce.com/service/",
+    "officialTitle": "Best Customer Service Software Powered by AI | Salesforce",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "sierra-ai",
+    "name": "Sierra",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://sierra.ai/",
+    "sourceUrl": "https://sierra.ai/",
+    "officialTitle": "Better customer experiences | Sierra",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "udesk",
+    "name": "Sobot",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.sobot.io/",
+    "sourceUrl": "https://www.sobot.io/",
+    "officialTitle": "Sobot: The Agentic Customer Contact Platform | AI Agent",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "solarwinds-service-desk",
+    "name": "SolarWinds Service Desk",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.solarwinds.com/service-desk",
+    "sourceUrl": "https://www.solarwinds.com/service-desk",
+    "officialTitle": "Service Desk Software │ SolarWinds Service Desk | SolarWinds",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "keepsimple-inbox",
+    "name": "Spark Mail Teams",
+    "category": "Shared inbox",
+    "websiteUrl": "https://sparkmailapp.com/",
+    "sourceUrl": "https://sparkmailapp.com/",
+    "officialTitle": "Spark: Best email app for Windows, Mac, iOS & Android",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://sparkmailapp.com/pricing"
+  },
+  {
+    "slug": "spiceworks",
+    "name": "Spiceworks Cloud Help Desk",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.spiceworks.com/free-cloud-help-desk-software/",
+    "sourceUrl": "https://www.spiceworks.com/free-cloud-help-desk-software/",
+    "officialTitle": "Spiceworks Cloud Based Help Desk Software – The free ticketing tool for every department",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "stonly",
+    "name": "Stonly",
+    "category": "Self-service & KB",
+    "websiteUrl": "https://stonly.com/",
+    "sourceUrl": "https://stonly.com/",
+    "officialTitle": "Knowledge Management For Customer Service | Stonly",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://stonly.com/pricing"
+  },
+  {
+    "slug": "superops",
+    "name": "SuperOps",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://superops.com/",
+    "sourceUrl": "https://superops.com/",
+    "officialTitle": "Autonomous Endpoint Management for IT &amp; MSP Teams | SuperOps",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://superops.com/pricing"
+  },
+  {
+    "slug": "supportpal",
+    "name": "SupportPal",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.supportpal.com/",
+    "sourceUrl": "https://www.supportpal.com/",
+    "officialTitle": "SupportPal | Smart Self-Hosted, On-Premise Help Desk Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.supportpal.com/pricing"
+  },
+  {
+    "slug": "syncro",
+    "name": "Syncro",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://syncromsp.com/",
+    "sourceUrl": "https://syncromsp.com/",
+    "officialTitle": "RMM and PSA Software for MSPs and IT Teams | Syncro",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://syncromsp.com/pricing/"
+  },
+  {
+    "slug": "sysaid",
+    "name": "SysAid",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.sysaid.com/",
+    "sourceUrl": "https://www.sysaid.com/",
+    "officialTitle": "SysAid: ITSM Software With Agentic AI That Gets IT Done",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "talkdesk",
+    "name": "Talkdesk",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.talkdesk.com/",
+    "sourceUrl": "https://www.talkdesk.com/",
+    "officialTitle": "AI Customer Experience Automation Solutions | Contact Center Software | Talkdesk",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.talkdesk.com/pricing"
+  },
+  {
+    "slug": "tawk-to",
+    "name": "tawk.to",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.tawk.to/",
+    "sourceUrl": "https://www.tawk.to/",
+    "officialTitle": "tawk.to - Free Live Chat Software for Your Website",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.tawk.to/pricing/"
+  },
+  {
+    "slug": "team-support",
+    "name": "TeamSupport",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.teamsupport.com/",
+    "sourceUrl": "https://www.teamsupport.com/",
+    "officialTitle": "TeamSupport | AI-Native Platform for B2B Support & Success",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.teamsupport.com/pricing"
+  },
+  {
+    "slug": "teamwork-desk",
+    "name": "Teamwork Desk",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.teamwork.com/desk/",
+    "sourceUrl": "https://www.teamwork.com/desk/",
+    "officialTitle": "Help Desk Software | Teamwork.com",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "thena",
+    "name": "Thena",
+    "category": "B2B developer support",
+    "websiteUrl": "https://www.thena.ai/",
+    "sourceUrl": "https://www.thena.ai/",
+    "officialTitle": "Thena | AI customer support for B2B teams | Slack, Email, &amp; Chat",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.thena.ai/pricing"
+  },
+  {
+    "slug": "topdesk",
+    "name": "TOPdesk",
+    "category": "ITSM & service desk",
+    "websiteUrl": "https://www.topdesk.com/",
+    "sourceUrl": "https://www.topdesk.com/",
+    "officialTitle": "IT Service Management Platform - Top ITSM Solution | TOPdesk",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "trengo",
+    "name": "Trengo",
+    "category": "Omnichannel",
+    "websiteUrl": "https://trengo.com/",
+    "sourceUrl": "https://trengo.com/",
+    "officialTitle": "Customer engagement platform for seamless omnichannel communication",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://trengo.com/pricing"
+  },
+  {
+    "slug": "twilio-flex",
+    "name": "Twilio Flex",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.twilio.com/en-us/flex",
+    "sourceUrl": "https://www.twilio.com/en-us/flex",
+    "officialTitle": "Contact center software and AI assistance | Twilio",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.twilio.com/en-us/flex/pricing"
+  },
+  {
+    "slug": "ultimate-ai",
+    "name": "Ultimate",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.ultimate.ai/",
+    "sourceUrl": "https://www.ultimate.ai/",
+    "officialTitle": "AI agents for customer service",
+    "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "unthread",
+    "name": "Unthread",
+    "category": "B2B developer support",
+    "websiteUrl": "https://unthread.io/",
+    "sourceUrl": "https://unthread.io/",
+    "officialTitle": "Unthread",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://unthread.io/pricing"
+  },
+  {
+    "slug": "use-response",
+    "name": "UseResponse",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.useresponse.com/",
+    "sourceUrl": "https://www.useresponse.com/",
+    "officialTitle": "UseResponse - Customer Service Software",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.useresponse.com/pricing"
+  },
+  {
+    "slug": "userlike",
+    "name": "Userlike",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.userlike.com/",
+    "sourceUrl": "https://www.userlike.com/",
+    "officialTitle": "AI customer communication for sales &amp; support – Lime Connect (ex Userlike)",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.userlike.com/en/pricing"
+  },
+  {
+    "slug": "uvdesk",
+    "name": "UVdesk",
+    "category": "Open source",
+    "websiteUrl": "https://www.uvdesk.com/",
+    "sourceUrl": "https://github.com/uvdesk/community-skeleton",
+    "officialTitle": "Open Source Helpdesk System for eCommerce, Marketplaces &amp; Multichannel - UVdesk",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.uvdesk.com/en/pricing/",
+    "repoUrl": "https://github.com/uvdesk/community-skeleton",
+    "openSource": true
+  },
+  {
+    "slug": "vision-helpdesk",
+    "name": "Vision Helpdesk",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.visionhelpdesk.com/",
+    "sourceUrl": "https://www.visionhelpdesk.com/",
+    "officialTitle": "Customer Service Software by Vision Helpdesk",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.visionhelpdesk.com/pricing.html"
+  },
+  {
+    "slug": "wati",
+    "name": "WATI",
+    "category": "Omnichannel",
+    "websiteUrl": "https://www.wati.io/",
+    "sourceUrl": "https://www.wati.io/",
+    "officialTitle": "Wati | AI Platform for WhatsApp Business, Instagram &amp; More",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.wati.io/pricing/"
+  },
+  {
+    "slug": "zammad",
+    "name": "Zammad",
+    "category": "Open source",
+    "websiteUrl": "https://zammad.org/",
+    "sourceUrl": "https://github.com/zammad/zammad",
+    "officialTitle": "Zammad Community | Home &amp; Download",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://zammad.com/en/pricing",
+    "repoUrl": "https://github.com/zammad/zammad",
+    "openSource": true
+  },
+  {
+    "slug": "zendesk",
+    "name": "Zendesk",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.zendesk.com/",
+    "sourceUrl": "https://www.zendesk.com/",
+    "officialTitle": "AI-Powered Customer Service Platform | Zendesk",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.zendesk.com/pricing/"
+  },
+  {
+    "slug": "zoho-desk",
+    "name": "Zoho Desk",
+    "category": "Helpdesk & ticketing",
+    "websiteUrl": "https://www.zoho.com/desk/",
+    "sourceUrl": "https://www.zoho.com/desk/",
+    "officialTitle": "AI customer service software for every business | Zoho Desk",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.zoho.com/desk/pricing.html"
+  },
+  {
+    "slug": "zoho-salesiq",
+    "name": "Zoho SalesIQ",
+    "category": "Live chat & AI",
+    "websiteUrl": "https://www.zoho.com/salesiq/",
+    "sourceUrl": "https://www.zoho.com/salesiq/",
+    "officialTitle": "Zoho SalesIQ | The Customer Engagement Platform For Your Business",
+    "checkedAt": "2026-12-20",
+    "pricingUrl": "https://www.zoho.com/salesiq/pricing.html"
+  }
+]

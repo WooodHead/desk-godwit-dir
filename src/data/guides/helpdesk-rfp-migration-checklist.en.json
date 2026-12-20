@@ -1,0 +1,184 @@
+{
+  "slug": "helpdesk-rfp-migration-checklist",
+  "title": "Customer Support Helpdesk RFP & Migration Checklist: Vendor Scoring, Quote Checks, and Cutover Guide",
+  "summary": "A field-tested 2026 procurement and migration manual covering vendor archetype shortlisting, a 100-point RFP evaluation rubric, quote verification checks, a 6-phase data cutover checklist, and a 15-to-22-seat B2B software budget case study using verified official rates.",
+  "updatedAt": "2026-12-20",
+  "readMinutes": 12,
+  "intro": [
+    "Replacing a customer support helpdesk rarely fails because an inbox cannot send email. Migrations stall—or blow past approved budgets—because procurement teams compare incompatible pricing units, overlook hidden renewal and AI billing rules, skip sandbox data-mapping tests, or cut over DNS and forwarding rules before agents finish practicing.",
+    "This guide pairs a structured Request for Proposal (RFP) evaluation toolkit with a practical six-phase migration checklist. Every software rate referenced below is verified against official published pricing checked on 2026-12-20, spanning shared-inbox tools, full ticketing desks, e-commerce volume tiers, flat workspace plans, live-chat platforms, and $0-license open-source alternatives.",
+    "USD estimate disclaimer: All dollar amounts represent published base software license subtotals checked on 2026-12-20 and are provided solely for internal budgeting, RFP scoring, and shortlist comparisons. They exclude taxes, SMS and MMS messaging, voice minutes, WhatsApp carrier fees, paid add-ons not explicitly listed, professional migration services, and self-hosted server infrastructure or IT labor. Written vendor quotes and executed order forms always govern final contract pricing."
+  ],
+  "sections": [
+    {
+      "heading": "1. Define Your Support Requirements Before Issuing an RFP",
+      "paragraphs": [
+        "Sending a generic 80-question spreadsheet to ten vendors wastes everyone's time and returns incomparable PDFs. Start by writing a crisp two-page internal brief grounded in the last 90 to 180 days of real ticket exports. Record your exact monthly ticket count (median and peak), primary intake channels (email, live chat, contact forms, social messages, SMS, voice), internal escalation habits, and every person who touches the inbox—separating full-time agents from part-time staff and occasional read-only reviewers.",
+        "Also flag non-negotiable operational constraints upfront: customer data-residency regions, required single sign-on or audit-log capabilities, retention periods for closed tickets and attachments, integrations with CRM or order systems, and whether your leadership wants human-led replies, agent-assist drafting, or autonomous AI resolution. Sharing these exact facts lets vendors quote realistic tiers instead of lowball starter plans that fail during implementation."
+      ],
+      "bullets": [
+        "Count active channels separately so vendors cannot silently omit voice, SMS, or WhatsApp charges from the base table.",
+        "Export 12 months of ticket timestamps, tags, priority levels, and attachment sizes before booking live vendor demos.",
+        "Write down three must-pass workflows—such as VIP routing, SLA reminders, and refund approvals—and ask every finalist to demonstrate those exact flows live."
+      ]
+    },
+    {
+      "heading": "2. Build a Balanced Shortlist Across the Five Helpdesk Archetypes",
+      "paragraphs": [
+        "Most RFPs fail to compare like with like. Before scoring features, group candidate platforms by operational archetype and published billing unit so you evaluate genuine contenders for your team rather than mixing lightweight Gmail plugins with high-volume e-commerce desks.",
+        "Shared-inbox teams that rely heavily on email collaboration often shortlist Drag Starter ($12/user/month annual), HelpSpace Starter ($12/user/month annual), Missive Starter ($14/user/month annual), SupportBee Startup ($17/seat/month annual), Help Scout Standard ($25/user/month annual, plus Envoy AI at $0.75/resolution), and Front Starter ($25/seat/month annual, plus AI Agent starting from $0.39/conversation). Full-suite ticketing and SLA desks suited to B2B operations include Mojo Helpdesk Team ($14/agent/month), LiveAgent Small ($15/agent/month annual), Freshdesk Growth ($19/agent/month annual, with optional Freddy Copilot at $29/agent/month), HappyFox Basic ($24/agent/month annual), and Plain Foundation ($45/user/month annual) for high-touch technical support.",
+        "Online stores often compare Gorgias's ticket-volume plans (Starter $40/50 tickets, Basic $90/300, Pro $550/2,000, Advanced $1,430/5,000 with unlimited agents) against Re:amaze Basic ($26/user/month annual plus $0.85 per extra AI resolution). Teams prioritizing live website chat or predictable flat workspace caps compare Smartsupp Solo ($17/month annual), LiveChat Starter ($19/user/month annual), JivoChat Pro ($28/agent/month annual), Olark Live Chat ($29/agent/month with no AI), Intercom Essential ($29/seat/month annual plus Fin AI at $0.99/outcome), and Crisp's flat workspace tiers (Free $0/2 seats, Mini $45/4 seats, Essentials $95/10 seats, Plus $295/25 seats). Finally, engineering-backed buyers with strict data control evaluate $0 software-license open-source tools: Chatwoot self-hosted OSS (compared with $19/agent/month on Chatwoot Startups Cloud), FreeScout, osTicket, GLPI, and Frappe Helpdesk."
+      ]
+    },
+    {
+      "heading": "3. Apply a Weighted 100-Point RFP Evaluation Rubric",
+      "paragraphs": [
+        "Score finalists independently before holding a team debrief so the loudest demo presentation does not win by default. Assign numeric scores from 0 to 5 on each criterion, multiply by the weight percentage, and require written evidence—such as contract clauses, API documentation, or sandbox test outputs—for every score above 3.",
+        "Give total cost predictability the single highest weight (25 points), measuring base license subtotal at both Year 1 and Year 3 headcount, AI fee variability, and renewal cap protections. Assign core workflow fit and SLA/routing depth 20 points, data portability and migration tooling 20 points (especially clean JSON/CSV exports of threads, internal notes, and attachments on exit), security/permissions/compliance 15 points, AI billing transparency and spend controls 10 points, and onboarding support plus vendor contract exit terms 10 points. A tool with strong demo polish but weak data export APIs should never beat a reliable desk that protects long-term exit flexibility."
+      ]
+    },
+    {
+      "heading": "4. Contract and Quote Verification Checks Before Signing",
+      "paragraphs": [
+        "Published website rates are only a starting anchor; signed order forms define what finance actually pays. Before signing, ask every finalist to confirm seven specific commercial points directly in writing inside the quote or MSA addendum—never rely on verbal demo assurances.",
+        "First, confirm the exact billing definition of an active seat versus a collaborator, light viewer, or deactivated agent. Second, lock down whether annual commitments allow step-downs if ticket volume or headcount drops at renewal or after a seasonal peak. Third, inspect AI billing definitions: what qualifies as a billable 'outcome,' 'resolution,' or 'conversation,' whether customers reopening a ticket trigger duplicate charges, what included allotment ships with plans like Re:amaze Basic, and what the final contracted unit rate is for Front's 'from $0.39/conversation' tier. Fourth, verify renewal uplift caps, notice windows to cancel auto-renewal, SMS/voice/WhatsApp exclusions, and full export rights upon termination."
+      ],
+      "bullets": [
+        "Demand written confirmation of how unused ticket quotas, seat additions mid-year, and mid-term downgrades are prorated.",
+        "Check whether historical ticket archives stay accessible in read-only export format during any post-cancellation grace window.",
+        "Require separate quote lines for base license, optional AI copilots or per-outcome credits, onboarding packages, and tax estimates.",
+        "Confirm whether API rate limits are high enough to run bulk historical imports and exports without paid enterprise tiers."
+      ]
+    },
+    {
+      "heading": "5. Six-Phase Helpdesk Migration and Cutover Checklist",
+      "paragraphs": [
+        "Treat migration as an operational release with reversible checkpoints, not an overnight password swap. For teams of 10 to 30 agents migrating several years of tickets, reserve three to six weeks from kickoff to decommissioning legacy access.",
+        "Phase 1 — Inventory and hygiene (Week 1): Audit active support email addresses, forwarding aliases, DNS authentication records (SPF, DKIM, DMARC), saved macros, automation rules, SLA timers, tags, custom fields, and integrations. Retire stale mailboxes and obsolete macros before importing them so you do not drag legacy clutter into a clean desk. Export a full backup snapshot of legacy tickets and attachments stored outside both vendor platforms.",
+        "Phase 2 — Field mapping and sandbox test import (Week 2): Map legacy statuses, priorities, groups, customer IDs, timestamps, internal notes, and public replies into the new vendor's schema. Import a realistic 500- to 1,000-ticket sample—including edge cases such as multi-recipient CC threads, oversized PDF attachments, merged tickets, and inline screenshots—into a sandbox environment. Verify that internal notes never flip to customer-visible public replies.",
+        "Phase 3 — Parallel dry-run and integration testing (Week 3): Replicate forwarding rules into a staging address, test auto-acknowledgments to eliminate mail loops, verify webhook endpoints and CRM/order lookups, test role-based permissions for billing versus support versus read-only users, and verify AI agent boundaries against sensitive refund or legal queries.",
+        "Phase 4 — Agent training and cutover runbook (Week 4): Run two short live drills using real anonymized tickets before cutover day. Publish a timed cutover runbook with named owners for the freeze window, final incremental delta import, DNS/forwarding flip, SPF/DKIM verification, and explicit rollback triggers—for instance, halting cutover if outbound email fails SPF/DKIM checks or inbound tickets bounce for more than 15 minutes.",
+        "Phase 5 — Post-launch monitoring (Days 1–14 after cutover): Hold brief daily 10-minute standups covering bounce logs, missing attachments, SLA clock behavior, first-reply latency, customer complaint spikes, and early AI billing counts (cross-checking billed AI resolutions against randomly sampled transcripts). Keep the legacy desk readable—never forwarding-active—so agents can cross-check any obscure older thread.",
+        "Phase 6 — Decommissioning and archive verification (Weeks 5–6): Confirm the final full archive export opens cleanly off-platform, rotate and revoke legacy API keys and OAuth tokens, remove inactive user seats, and send written non-renewal notice well ahead of the legacy contract deadline."
+      ]
+    },
+    {
+      "heading": "6. Avoiding Common Open-Source and Self-Hosted Migration Traps",
+      "paragraphs": [
+        "When teams shortlist FreeScout, osTicket, GLPI, Frappe Helpdesk, or Chatwoot self-hosted OSS to capture $0 software licensing, the technical checklist expands slightly. Before greenlighting self-hosting in an RFP, assign named internal owners for SMTP/IMAP relay monitoring, TLS renewal, off-site encrypted database backups, upgrade testing on a staging server, and incident response outside business hours.",
+        "Also test attachment storage growth and full-text search performance on a realistic copy of your historical database before cutting over production traffic. An open-source desk that feels fast with 200 demo tickets can slow sharply once you import 150,000 historical threads without proper indexing and backup pruning. Compare total internal IT hours alongside external cloud bills against low-cost commercial alternatives such as Mojo Helpdesk Team ($14/agent/month), LiveAgent Small ($15/agent/month annual), Chatwoot Startups Cloud ($19/agent/month), or Crisp Plus ($295/month flat for up to 25 seats)."
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Table 1: 100-Point Weighted Helpdesk RFP Evaluation Rubric",
+      "headers": ["Evaluation Category", "Weight", "Core Evidence Required", "Common Red Flag"],
+      "rows": [
+        ["Total Cost Predictability (Yr 1 & Yr 3)", "25 pts", "Itemized annual quotes at current and +50% seats; renewal cap clause", "Headline rate hides mandatory higher tier or seat minimums"],
+        ["Workflow, Routing & SLA Fit", "20 pts", "Live demo of 3 real tickets including escalations and timers", "Workarounds rely on manual tagging or third-party scripts"],
+        ["Data Portability & Migration Tooling", "20 pts", "Sample JSON/CSV import & full export with attachments + notes", "Export strips internal notes, timestamps, or attachment links"],
+        ["Security, SSO & Access Controls", "15 pts", "Published security docs, role matrix, audit log sample", "Read-only stakeholders require full paid admin seats"],
+        ["AI Governance & Billing Transparency", "10 pts", "Written billable resolution definition + monthly cap options", "No spend cap; reopenings count as fresh billable resolutions"],
+        ["Onboarding Support & Exit Terms", "10 pts", "Named migration SLA, notice deadline, post-exit grace window", "Auto-renewal locks in 90+ days early with no downgrade rights"]
+      ]
+    },
+    {
+      "title": "Table 2: Six-Phase Helpdesk Migration & Cutover Checklist",
+      "headers": ["Phase & Timing", "Key Tasks", "Exit Gate Before Next Phase", "Rollback / Safety Control"],
+      "rows": [
+        ["1. Inventory & Hygiene (Wk 1)", "Audit mailboxes, DNS (SPF/DKIM/DMARC), macros, SLAs, tags, API apps", "Clean external backup snapshot verified", "No live forwarding rules touched yet"],
+        ["2. Mapping & Sandbox Import (Wk 2)", "Map fields, notes vs replies, attachments; load 500–1,000 test tickets", "Zero private notes leaked as public replies", "Import isolated to non-production sandbox"],
+        ["3. Dry-Run & Integrations (Wk 3)", "Test auto-replies, webhooks, CRM links, RBAC roles, AI guard rules", "Zero mail loops; accurate SLA timers confirmed", "Dedicated test address prevents live customer noise"],
+        ["4. Training & Cutover (Wk 4)", "Run live drills; execute freeze, delta sync, DNS/forwarding flip", "Outbound test mail passes SPF/DKIM; live reply sent", "Revert forwarding if bounces exceed 15 min"],
+        ["5. Hypercare Monitoring (Days 1–14)", "Monitor reply times, bounces, SLA alerts, and billed AI outcomes", "14 consecutive stable days; sample billing audit clean", "Legacy desk kept online in read-only mode"],
+        ["6. Decommissioning (Wks 5–6)", "Revoke old API keys, verify final export, cancel legacy renewal", "Written cancellation confirmation saved by finance", "Offline archive retained per policy"]
+      ]
+    },
+    {
+      "title": "Table 3: Vendor Archetype Comparison Matrix (Verified 2026-12-20 Official Rates, USD)",
+      "headers": ["Archetype", "Representative Tools", "Published Rate", "Best Fit Profile", "Watch-Out Item"],
+      "rows": [
+        ["Shared-Inbox Email", "Drag / HelpSpace / Missive / SupportBee", "$12 / $12 / $14 / $17 per mo*", "Email-first small teams collaborating on threads", "Verify SLA depth & reporting needs"],
+        ["Shared-Inbox + AI", "Help Scout / Front Starter", "$25/mo + $0.75 AI / from $0.39 AI*", "Balanced email support with optional AI deflection", "Per-outcome AI scales with ticket spikes"],
+        ["Ticketing & SLA Desks", "Mojo / LiveAgent / Freshdesk / HappyFox / Plain", "$14 / $15 / $19 / $24 / $45 per mo*", "B2B, IT & structured ticket queues", "Freshdesk Freddy Copilot adds $29/agent/mo opt."],
+        ["E-commerce Volume", "Gorgias / Re:amaze Basic", "$40–$1,430 vol. / $26 seat + $0.85 AI*", "High-headcount or storefront-heavy brands", "Verify Q4 peak tier step-down rules"],
+        ["Live Chat & Flat Tiers", "Crisp / Smartsupp / LiveChat / JivoChat / Olark / Intercom", "$0–$295 flat / $17–$29 seat*", "Chat-first sites; Crisp fits 4–25 seats flat", "Intercom Fin AI adds $0.99/outcome; Olark has no AI"],
+        ["Open-Source Self-Host", "Chatwoot OSS / FreeScout / osTicket / GLPI / Frappe", "$0 license (Chatwoot Cloud $19/mo)", "Teams with in-house engineers & data rules", "Hosting, backups, updates & IT hours excluded"]
+      ]
+    },
+    {
+      "title": "Table 4: Northbridge Case Study — 12-Month Software Subtotal at 15 vs. 22 Agents (3,200 Tickets/Mo)",
+      "headers": ["RFP Finalist (Published Rate)", "15 Agents / Yr (Base)", "15 Agents w/ Modeled AI*", "22 Agents / Yr (Base)", "Scale Observation"],
+      "rows": [
+        ["Crisp Plus ($295/mo flat, cap 25)", "$3,540", "$3,540 (no per-outcome fee)", "$3,540", "Flat across 15→22 seats; 3 spare left"],
+        ["Mojo Helpdesk Team ($14/agent)", "$2,520", "$2,520", "$3,696", "Crosses above Crisp Plus by 22 agents"],
+        ["LiveAgent Small ($15/agent annual)", "$2,700", "$2,700", "$3,960", "Strong low-cost seat baseline"],
+        ["Freshdesk Growth ($19/agent annual)", "$3,420", "$6,900 (Copilot on 10 core)", "$5,016", "All 15 w/ Copilot = $8,640/yr"],
+        ["HappyFox Basic ($24/agent annual)", "$4,320", "$4,320", "$6,336", "Annual base without AI add-ons"],
+        ["Help Scout Standard ($25/user annual)", "$4,500", "$11,700 (+9,600 × $0.75)", "$6,600", "AI adds $7,200/yr at 25% resolution"],
+        ["Front Starter ($25/seat annual)", "$4,500", "$8,244 floor (+9,600 × $0.39)", "$6,600", "Published AI rate is a starting floor"],
+        ["Intercom Essential ($29/seat annual)", "$5,220", "$14,724 (+9,600 × $0.99)", "$7,656", "AI adds $9,504/yr at 25% resolution"],
+        ["Plain Foundation ($45/user annual)", "$8,100", "$8,100", "$11,880", "Suited for high-value technical B2B"],
+        ["Gorgias Advanced ($1,430/mo, 5,000 tix)", "$17,160", "$17,160", "$17,160", "Unlimited seats; high cost at 3,200 tix/mo"],
+        ["Open-source OSS (Chatwoot / FreeScout etc.)", "$0 license", "$0 license", "$0 license", "Hosting & IT labor excluded"]
+      ]
+    }
+  ],
+  "caseStudy": {
+    "title": "Worked Numerical Case Study: Northbridge B2B Supply (15→22 Agent RFP Comparison)",
+    "paragraphs": [
+      "Northbridge B2B Supply is a fictional illustrative wholesale distributor issuing an RFP to replace a legacy shared mailbox. Today, 15 employees require logins: 10 full-time support reps, 3 account managers handling escalations, and 2 billing specialists. Monthly volume averages 3,200 tickets (38,400 per year), and leadership expects headcount to grow to 22 active logins within three years. All numbers below use only verified 2026-12-20 published official rates and exclude taxes, SMS, voice, migration services, and self-hosted infrastructure.",
+      "Looking strictly at Year 1 base software licenses (15 logins), Mojo Helpdesk Team leads on unit price at $2,520/year (15 × $14 × 12), followed by LiveAgent Small at $2,700/year (15 × $15 × 12), Freshdesk Growth at $3,420/year (15 × $19 × 12), Crisp Plus at $3,540/year flat ($295 × 12, covering up to 25 seats), HappyFox Basic at $4,320/year (15 × $24 × 12), Help Scout Standard and Front Starter at $4,500/year each (15 × $25 × 12), Intercom Essential at $5,220/year (15 × $29 × 12), and Plain Foundation at $8,100/year (15 × $45 × 12). Gorgias requires stepping up past Pro (2,000 tickets) to Advanced (5,000 tickets, $1,430/month), yielding $17,160/year—economically mismatched for a 15-agent team with 3,200 monthly tickets unless it plans to add dozens more seats.",
+      "Two twists emerge when procurement models AI and Year 3 headcount growth. First, suppose AI handles 25% of tickets (800 resolutions/month, or 9,600/year). Help Scout's Envoy AI adds $7,200/year (9,600 × $0.75) for a $11,700/year subtotal; Intercom's Fin AI adds $9,504/year (9,600 × $0.99) for a $14,724/year subtotal; Front's AI Agent adds at least $3,744/year at the $0.39 starting floor for an $8,244/year floor subtotal. By contrast, licensing Freshdesk Freddy Copilot strictly on the 10 full-time reps (assuming mixed add-on licensing is approved in writing) adds $3,480/year (10 × $29 × 12) for a fixed $6,900/year subtotal—or $8,640/year if deployed to all 15 agents. Second, watch what happens at 22 agents in Year 3: Mojo climbs to $3,696/year, LiveAgent to $3,960/year, Freshdesk base to $5,016/year, HappyFox to $6,336/year, Help Scout base to $6,600/year, and Intercom base to $7,656/year. Crisp Plus remains $3,540/year flat—cheaper than every commercial per-seat finalist except Drag/HelpSpace ($3,168/year each at $12/user)—while still leaving 3 unused seats under its 25-seat cap.",
+      "Footnote on Table 3 & 4: (*) Annual billing applies where published (Drag, HelpSpace, Missive, SupportBee, Freshdesk, HappyFox, Help Scout, Front, Re:amaze, LiveAgent, Smartsupp, LiveChat, JivoChat, Intercom, Plain). Mojo Helpdesk Team ($14/agent/mo), Olark ($29/agent/mo, no AI), Chatwoot Startups Cloud ($19/agent/mo), Gorgias monthly tiers, and Crisp workspace tiers reflect published schedule terms checked 2026-12-20. Self-hosted open-source tools ($0 software license) require separate TCO line items for server hosting, backup storage, SSL/email deliverability, and staff engineering hours."
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long should a mid-size team plan for a helpdesk RFP and migration?",
+      "a": "Allow two to four weeks to run a structured RFP (requirements brief, shortlist demos, written quote checks, and contract review) plus three to six weeks for a six-phase technical migration covering hygiene, sandbox imports, dry-run testing, training, cutover, and two weeks of monitoring."
+    },
+    {
+      "q": "What is the single riskiest step during a helpdesk migration cutover?",
+      "a": "Flipping inbound forwarding or DNS mail settings before testing SPF/DKIM/DMARC authentication, auto-reply loops, and internal-note privacy. Always run a sandbox test import of 500 to 1,000 real tickets first and define a written rollback trigger if outbound mail fails checks or inbound mail bounces for over 15 minutes."
+    },
+    {
+      "q": "Why should an RFP model both Year 1 and Year 3 seat counts?",
+      "a": "Per-seat pricing scales linearly, whereas flat workspace tiers stay fixed inside their caps. In our worked case study, Mojo Helpdesk Team ($14/agent/month) beats Crisp Plus ($295/month flat, cap 25) at 15 agents ($2,520 vs. $3,540/year) but becomes more expensive at 22 agents ($3,696 vs. $3,540/year)."
+    },
+    {
+      "q": "Should read-only stakeholders be excluded when estimating seat counts?",
+      "a": "Never assume read-only access is free. Ask every vendor in writing whether billing, warehouse, sales, or executive reviewers require paid full seats, discounted collaborator roles, or can view forwarded email summaries without logins. Overlooking casual logins is one of the fastest ways to overshoot budget."
+    },
+    {
+      "q": "How do we audit AI resolution charges right after migration?",
+      "a": "During the first 14 days post-launch, pull a random sample of 30 to 50 conversations marked as billable AI outcomes or resolutions. Verify each met the written contract definition, check that customer reopenings did not trigger duplicate charges, and cross-check the count against the vendor dashboard before Month 1 closes."
+    },
+    {
+      "q": "When should a team keep legacy helpdesk data online after cutover?",
+      "a": "Keep the legacy platform accessible in read-only mode (with forwarding and outbound triggers disabled) for at least two to four weeks while verifying that your off-platform archive export contains every ticket thread, internal note, timestamp, and attachment cleanly. Revoke API keys and send written cancellation notice before the auto-renewal cutoff."
+    },
+    {
+      "q": "Does switching to open-source software remove procurement risk?",
+      "a": "It removes vendor license lock-in and per-seat renewals for products like Chatwoot OSS, FreeScout, osTicket, GLPI, and Frappe Helpdesk, which carry $0 software license fees. However, it introduces operational risk around upgrades, backups, email deliverability, security patching, and staff turnover—so score internal IT capacity honestly inside your RFP."
+    }
+  ],
+  "sources": [
+    { "label": "Freshdesk Official Pricing", "url": "https://www.freshworks.com/freshdesk/pricing/" },
+    { "label": "Crisp Official Pricing", "url": "https://crisp.chat/en/pricing/" },
+    { "label": "Intercom Official Pricing", "url": "https://www.intercom.com/pricing" },
+    { "label": "Help Scout Official Pricing", "url": "https://www.helpscout.com/pricing/" },
+    { "label": "Front Official Pricing", "url": "https://front.com/pricing" },
+    { "label": "Gorgias Official Pricing", "url": "https://www.gorgias.com/pricing" },
+    { "label": "Re:amaze Official Pricing", "url": "https://www.reamaze.com/pricing" },
+    { "label": "LiveAgent Official Pricing", "url": "https://www.liveagent.com/pricing/" },
+    { "label": "Mojo Helpdesk Official Pricing", "url": "https://www.mojohelpdesk.com/pricing" },
+    { "label": "HappyFox Official Pricing", "url": "https://www.happyfox.com/help-desk-price/" },
+    { "label": "Plain Official Pricing", "url": "https://www.plain.com/pricing" },
+    { "label": "Chatwoot Official Pricing", "url": "https://www.chatwoot.com/pricing" },
+    { "label": "osTicket Official Site", "url": "https://osticket.com/" },
+    { "label": "GLPI Official Site", "url": "https://glpi-project.org/" },
+    { "label": "Frappe Helpdesk Official Site", "url": "https://frappe.io/helpdesk" }
+  ]
+}
