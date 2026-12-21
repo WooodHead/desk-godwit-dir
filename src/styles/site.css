@@ -169,11 +169,25 @@ p, li { text-wrap: pretty; line-height: 1.62; }
 .dg-plan { display: flex; flex-direction: column; height: 100%; background: var(--deck); border: 1px solid var(--line); padding: 26px; }
 .dg-plan-focus { background: var(--teal-soft); border-color: var(--teal); }
 .dg-plan-body { flex: 1; }
+.dg-plan-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .dg-plan-kicker { font-size: 12px; font-weight: 800; color: var(--amber); text-transform: uppercase; letter-spacing: 0.08em; }
-.dg-plan-price { display: block; font-size: 44px; color: var(--teal); margin: 8px 0 4px; }
-.dg-plan-list { padding-left: 18px; margin: 18px 0 24px; font-size: 14px; }
+/* 优惠码胶囊：字号不低于 12px，单行不折行 */
+.dg-promo-pill { display: inline-flex; align-items: center; padding: 3px 9px; font-size: 12px; font-weight: 700; white-space: nowrap; background: var(--teal); color: #ffffff; }
+.dg-price-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin: 10px 0 4px; }
+.dg-plan-price { display: inline-block; font-size: 40px; line-height: 1.05; color: var(--teal); margin: 0; }
+.dg-plan-strike { font-size: 18px; color: var(--muted); text-decoration: line-through; }
+.dg-plan-sub { margin: 0; font-size: 13px; color: var(--muted); }
+.dg-plan-list { padding-left: 18px; margin: 18px 0 22px; font-size: 14px; }
 .dg-plan-list li { margin-bottom: 8px; }
-.dg-plan-cta { width: 100%; margin-top: auto; }
+.dg-plan-foot { margin-top: auto; display: flex; flex-direction: column; gap: 8px; }
+.dg-plan-cta { width: 100%; margin-top: auto; white-space: nowrap; }
+.dg-plan-guarantee { margin: 0; font-size: 12px; color: var(--muted); text-align: center; }
+/* 已购用户登录恢复栏与全站会员横幅：无边框纯底色，杜绝嵌套边框与左侧彩条 */
+.dg-signin-strip { margin-top: 22px; padding: 14px 18px; background: var(--teal-soft); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; }
+.dg-allaccess { margin-top: 28px; padding: 24px 26px; background: var(--teal-soft); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; }
+.dg-allaccess-copy { max-width: 680px; }
+.dg-allaccess-copy h2 { margin: 6px 0 6px; font-size: 20px; color: var(--teal); }
+.dg-allaccess-copy p { margin: 0; font-size: 14px; color: var(--muted); }
 
 /* Forms, Account, Modal */
 .dg-form { max-width: 600px; display: grid; gap: 16px; margin-top: 22px; }

@@ -102,7 +102,15 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
   const t = labels(locale);
   const { account, startCheckout, startGoogleSignIn } = useDeskAccount();
   const [error, setError] = useState("");
-  const [busy, setBusy] = useState(false);
+  const [busyPlan, setBusyPlan] = useState<"pro" | "featured" | null>(null);
+  const zh = locale === "zh" || locale === "zh-tw";
+
+  // 与线上账户目录保持一致的原价与折后价（WELCOME25 75折，FOUNDER30 7折）
+  const proRegular = 12;
+  const proSale = "9";
+  const featuredRegular = 29;
+  const featuredSale = "20.30";
+  const allAccessUrl = "https://windseed.app/pricing?from=desk-godwit-dir";
 
   useEffect(() => {
     trackEvent("pricing_view", "pricing");
@@ -110,12 +118,12 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
 
   async function handleBuy(plan: "pro" | "featured") {
     setError("");
-    setBusy(true);
+    setBusyPlan(plan);
     trackEvent("checkout_started", plan);
     const res = await startCheckout(plan);
     if (!res.ok) {
       setError(res.error ?? "Unable to start checkout.");
-      setBusy(false);
+      setBusyPlan(null);
     }
   }
 
@@ -124,27 +132,60 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
       <Link to="/" className="dg-back">← {t.back}</Link>
       <h1>{t.pricing}</h1>
       <p className="dg-lead">{t.wbFeat1}</p>
+
+      {/* 未登录用户保留次级 Google 登录入口，便于已购用户恢复权益 */}
+      {!account.loggedIn && (
+        <section className="dg-signin-strip">
+          <span>
+            {zh
+              ? "已购买完整工作簿？用 Google 登录即可恢复下载权限；新买家可直接免登录结账。"
+              : "Already own Pro? Sign in with Google to restore access. New buyers can check out directly below."}
+          </span>
+          <button type="button" className="dg-btn-outline" onClick={() => startGoogleSignIn()}>
+            {t.googleSignIn}
+          </button>
+        </section>
+      )}
+
       <div className="dg-plans">
         <article className="dg-plan">
           <div className="dg-plan-body">
-            <span className="dg-plan-kicker">{t.freeSampleTitle}</span>
-            <strong className="dg-plan-price dg-mono">$0</strong>
-            <p className="dg-muted">{t.freeDownload}</p>
+            <div className="dg-plan-head">
+              <span className="dg-plan-kicker">{t.freeSampleTitle}</span>
+            </div>
+            <div className="dg-price-row">
+              <strong className="dg-plan-price dg-mono">$0</strong>
+            </div>
+            <p className="dg-plan-sub">{t.freeDownload}</p>
             <ul className="dg-plan-list">
               <li>{t.wbFeat1}</li>
               <li>{t.freeSampleTitle}</li>
               <li>{t.wbFeat3}</li>
             </ul>
           </div>
-          <a href="/api/export/sample" className="dg-btn-outline dg-plan-cta" onClick={() => trackEvent("sample_download", "pricing")}>
-            {t.downloadSample}
-          </a>
+          <div className="dg-plan-foot">
+            <a href="/api/export/sample" className="dg-btn-outline dg-plan-cta" onClick={() => trackEvent("sample_download", "pricing")}>
+              {t.downloadSample}
+            </a>
+          </div>
         </article>
+
+        {/* Pro 套餐：原价 $12 划线，结账自动套用 WELCOME25 享 75 折（$9） */}
         <article className="dg-plan dg-plan-focus">
           <div className="dg-plan-body">
-            <span className="dg-plan-kicker">{t.fullWorkbook}</span>
-            <strong className="dg-plan-price dg-mono">$19</strong>
-            <p className="dg-muted">{t.oneTime}</p>
+            <div className="dg-plan-head">
+              <span className="dg-plan-kicker">{zh ? "Pro 完整工作簿" : "Pro Workbook"}</span>
+              <span className="dg-promo-pill dg-mono">WELCOME25 · 25% OFF</span>
+            </div>
+            <div className="dg-price-row">
+              <strong className="dg-plan-price dg-mono">${proSale}</strong>
+              <span className="dg-plan-strike dg-mono">${proRegular}</span>
+            </div>
+            <p className="dg-plan-sub">
+              {zh
+                ? "一次买断 · 结账自动套用 WELCOME25 · 免登录直达收银台"
+                : "One-time · WELCOME25 auto-applied · No sign-in needed before checkout"}
+            </p>
             <ul className="dg-plan-list">
               <li>{t.wbFeat2}</li>
               <li>{t.wbFeat3}</li>
@@ -152,35 +193,95 @@ export function PricingPage({ locale }: { locale: SiteLocale }) {
               <li>{t.wbFeat5}</li>
             </ul>
           </div>
-          {account.active ? (
-            <a href="/api/export/workbook" className="dg-btn-primary dg-plan-cta" onClick={() => trackEvent("export_download", "pricing")}>
-              {t.fullWorkbook} ({items.length})
-            </a>
-          ) : (
-            // 免前置登录直接发起结账，按钮文案不带 Google 后缀
-            <button type="button" className="dg-btn-primary dg-plan-cta" disabled={busy} onClick={() => handleBuy("pro")}>
-              {t.buyWorkbook}
-            </button>
-          )}
+          <div className="dg-plan-foot">
+            {account.active ? (
+              <a href="/api/export/workbook" className="dg-btn-primary dg-plan-cta" onClick={() => trackEvent("export_download", "pricing")}>
+                {t.fullWorkbook} ({items.length})
+              </a>
+            ) : (
+              // 免前置登录直接发起收银台结账
+              <button type="button" className="dg-btn-primary dg-plan-cta" disabled={busyPlan === "pro"} onClick={() => handleBuy("pro")}>
+                {busyPlan === "pro"
+                  ? (zh ? "正在前往结账..." : "Opening checkout...")
+                  : (zh ? `买断 Pro 工作簿 ($${proSale})` : `Unlock Pro — $${proSale}`)}
+              </button>
+            )}
+            <p className="dg-plan-guarantee">
+              {zh
+                ? "14 天退款保障 · 支持银行卡 / Apple Pay / Google Pay"
+                : "14-day refund guarantee · Instant checkout, no sign-in required"}
+            </p>
+          </div>
         </article>
+
+        {/* 厂商优先收录套餐：原价 $29 划线，结账自动套用 FOUNDER30 享 7 折（$20.30） */}
         <article className="dg-plan">
           <div className="dg-plan-body">
-            <span className="dg-plan-kicker">{t.vendorPriorityTitle}</span>
-            <strong className="dg-plan-price dg-mono">$34</strong>
-            <p className="dg-muted">{t.oneTime}</p>
+            <div className="dg-plan-head">
+              <span className="dg-plan-kicker">{zh ? "厂商优先精选" : "Featured Listing"}</span>
+              <span className="dg-promo-pill dg-mono">FOUNDER30 · 30% OFF</span>
+            </div>
+            <div className="dg-price-row">
+              <strong className="dg-plan-price dg-mono">${featuredSale}</strong>
+              <span className="dg-plan-strike dg-mono">${featuredRegular}</span>
+            </div>
+            <p className="dg-plan-sub">
+              {zh
+                ? "一次买断 · 结账自动套用 FOUNDER30 · 免登录直接付款"
+                : "One-time · FOUNDER30 auto-applied · No sign-in needed before checkout"}
+            </p>
             <ul className="dg-plan-list">
               <li>{t.vendorFeat1}</li>
               <li>{t.vendorFeat2}</li>
               <li>{t.vendorFeat3}</li>
             </ul>
           </div>
-          <Link to="/$" params={{ _splat: "submit" }} className="dg-btn-outline dg-plan-cta">{t.submitOrClaim}</Link>
+          <div className="dg-plan-foot">
+            {account.featuredActive ? (
+              <Link to="/$" params={{ _splat: "submit" }} className="dg-btn-outline dg-plan-cta">
+                {zh ? "已购优先精选 · 提交产品" : "Featured Active · Submit Tool"}
+              </Link>
+            ) : (
+              <button type="button" className="dg-btn-outline dg-plan-cta" disabled={busyPlan === "featured"} onClick={() => handleBuy("featured")}>
+                {busyPlan === "featured"
+                  ? (zh ? "正在前往结账..." : "Opening checkout...")
+                  : (zh ? `开通优先精选 ($${featuredSale})` : `Get Featured — $${featuredSale}`)}
+              </button>
+            )}
+            <p className="dg-plan-guarantee">
+              {zh
+                ? "14 天退款保障 · 48 小时人工加急审核"
+                : "14-day refund guarantee · 48-hour priority B2B review"}
+            </p>
+          </div>
         </article>
       </div>
-      {!account.loggedIn && (
-        <p className="dg-mt"><button type="button" className="dg-inline-btn" onClick={() => startGoogleSignIn()}>{t.googleSignIn}</button></p>
-      )}
-      {error && <p className="dg-err">{error}</p>}
+
+      {error && <p className="dg-err dg-mt">{error}</p>}
+
+      {/* 无边框纯底色 WindSeed 全站会员横幅（不提及 $9 一次性） */}
+      <section className="dg-allaccess">
+        <div className="dg-allaccess-copy">
+          <div className="dg-plan-head" style={{ justifyContent: "flex-start" }}>
+            <span className="dg-plan-kicker">{zh ? "WindSeed 全站通用会员" : "WindSeed All-Access Membership"}</span>
+            <span className="dg-promo-pill dg-mono">{zh ? "省 57% · WELCOME25" : "Save 57% · WELCOME25"}</span>
+          </div>
+          <h2>
+            {zh
+              ? "WindSeed All-Access Membership — $6.19/mo（年付结账套用 WELCOME25）"
+              : "WindSeed All-Access Membership — $6.19/mo billed yearly with WELCOME25"}
+          </h2>
+          <p>
+            {zh
+              ? "原价 $99/yr · 省 57% · 一次解锁 128 款总价值 $2,548 的 Pro 产品，包含 DeskGodwit Pro 及全线比价目录与商务工具。"
+              : "$99/yr regular · Save 57% · unlocks 128 Pro products worth $2,548, including DeskGodwit Pro and every WindSeed research directory and calculator."}
+          </p>
+        </div>
+        <a href={allAccessUrl} target="_blank" rel="noopener noreferrer" className="dg-btn-primary">
+          {zh ? "查看全站会员 ($6.19/mo)" : "Get All-Access — $6.19/mo"}
+        </a>
+      </section>
+
       <p className="dg-note">{t.note}</p>
     </main>
   );
@@ -337,7 +438,7 @@ export function PolicyPage({ kind, locale, credits = [] }: { kind: "privacy" | "
   const map = {
     privacy: { title: t.privacy, paras: ["DeskGodwit stores only the minimal data required for Google sign-in sessions, saved budget presets, vendor submissions, and privacy-preserving aggregate counts.", "Payments are processed directly by Dodo Payments via Windseed. We do not sell customer lists."] },
     terms: { title: t.terms, paras: [t.disclaimerBody, "Published prices reflect public vendor pages checked on 2026-12-20. Vendors may change tiers or AI overage rates at any time."] },
-    refund: { title: t.refund, paras: ["The $19 Excel workbook is immediately downloadable; refunds are reviewed within 14 days if the workbook fails to open or differs materially from its description.", "The $34 vendor priority review covers editorial processing and may be refunded if declined prior to publication."] },
+    refund: { title: t.refund, paras: ["The $12 regular ($9 with WELCOME25) Excel workbook is immediately downloadable and covered by a 14-day refund guarantee if the file fails to open or differs materially from its description.", "The $29 regular ($20.30 with FOUNDER30) vendor priority review covers 48-hour editorial processing and is covered by our 14-day refund guarantee if declined prior to publication."] },
   }[kind];
   return (
     <main className="dg-wrap dg-detail">
