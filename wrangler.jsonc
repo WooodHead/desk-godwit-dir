@@ -81,6 +81,10 @@
         {
           "pattern": "deskgodwit.windseed.app/*",
           "zone_name": "windseed.app"
+        },
+        {
+          "pattern": "deskgodwit-dev.windseed.app/*",
+          "zone_name": "windseed.app"
         }
       ],
       "triggers": {
